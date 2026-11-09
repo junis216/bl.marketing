@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="brand-mam_tep_chung_thit-jar_front_120x94" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 94" width="120mm" height="94mm">
+  <defs>
+    <linearGradient id="gold-mam_tep_chung_thit-jar_front_120x94" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="25%" stop-color="#D97706"/>
+      <stop offset="50%" stop-color="#FDE047"/>
+      <stop offset="75%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <style>
+      #brand-mam_tep_chung_thit-jar_front_120x94 .bg-fill { fill: #FFFBEB; }
+      #brand-mam_tep_chung_thit-jar_front_120x94 .col-header { font-family: 'Georgia', 'Times New Roman', serif; font-weight: bold; font-size: 2.95px; fill: #7F1D1D; letter-spacing: 0.25px; }
+      #brand-mam_tep_chung_thit-jar_front_120x94 .sub-header { font-family: sans-serif; font-weight: bold; font-size: 2.1px; fill: #7F1D1D; }
+      #brand-mam_tep_chung_thit-jar_front_120x94 .body-txt { font-family: sans-serif; font-size: 1.98px; fill: #1C1917; }
+      #brand-mam_tep_chung_thit-jar_front_120x94 .brand-loc { font-family: 'Georgia', serif; font-style: italic; font-weight: bold; font-size: 2.15px; fill: #78350F; letter-spacing: 0.25px; }
+      #brand-mam_tep_chung_thit-jar_front_120x94 .brand-main { font-family: 'Georgia', 'Times New Roman', serif; font-weight: bold; font-size: 5.9px; fill: #7F1D1D; letter-spacing: 0.9px; }
+      #brand-mam_tep_chung_thit-jar_front_120x94 .prod-title { font-family: 'Georgia', 'Times New Roman', serif; font-weight: bold; font-size: 6.2px; fill: #7F1D1D; letter-spacing: 0.25px; }
+      #brand-mam_tep_chung_thit-jar_front_120x94 .prod-sub { font-family: sans-serif; font-weight: bold; font-size: 2.22px; fill: #92400E; letter-spacing: 0.3px; }
+      #brand-mam_tep_chung_thit-jar_front_120x94 .badge-txt { font-family: sans-serif; font-weight: bold; font-size: 2.25px; fill: #FEF3C7; letter-spacing: 0.22px; }
+    </style>
+  </defs>
+  <g id="comp-structural-shell">
+    <rect id="bg-bleed" x="0" y="0" width="120" height="94" class="bg-fill"/>
+    <rect id="top-band" x="0" y="0" width="120" height="2.8" fill="#7F1D1D"/>
+    <rect id="bottom-band" x="0" y="91.2" width="120" height="2.8" fill="#78350F"/>
+    <rect id="border-outer" x="3.8" y="3.8" width="112.4" height="86.4" fill="none" stroke="url(#gold-mam_tep_chung_thit-jar_front_120x94)" stroke-width="0.6"/>
+    <rect id="border-inner" x="5.0" y="5.0" width="110" height="84" fill="none" stroke="#D97706" stroke-width="0.25"/>
+    
+  </g>
+
+  <svg id="slot-center-header" data-component="BrandHeader" data-variant="royal_scroll_banner" x="8.0" y="8.8" width="104" height="26.2" viewBox="0 0 104 26.2" overflow="hidden">
+    <rect x="8" y="0.8" width="88" height="4.4" rx="1.0" fill="#FEF3C7" stroke="#D97706" stroke-width="0.3"/>
+    <text id="brand-origin" x="52" y="3.7" text-anchor="middle" class="brand-loc">ĐẶC SẢN TIẾN VUA CỔ TRUYỀN XỨ THANH (TỪ 1985)</text>
+    <text id="brand-name" x="52" y="11.4" text-anchor="middle" class="brand-main">AN HẠNH BA LÀNG</text>
+    <path d="M16,13.4 L88,13.4" stroke="url(#gold-mam_tep_chung_thit-jar_front_120x94)" stroke-width="0.45"/>
+    <circle cx="52" cy="13.4" r="1.0" fill="#7F1D1D" stroke="url(#gold-mam_tep_chung_thit-jar_front_120x94)" stroke-width="0.3"/>
+    <text id="product-title" x="52" y="20.4" text-anchor="middle" class="prod-title" textLength="98.0" lengthAdjust="spacingAndGlyphs">MẮM TÉP ĐỒNG THƯỢNG HẠNG</text>
+    <text id="product-subtitle" x="52" y="24.8" text-anchor="middle" class="prod-sub">LÊN MEN THÍNH GẠO RANG VÀNG • THƠM NỒNG ĐẬM ĐÀ</text>
+  </svg>
+  <svg id="slot-center-art" data-component="MedallionArt" data-variant="royal_monogram_ah" x="45.0" y="35.5" width="30" height="29.5" viewBox="-15 -14.75 30 29.5" overflow="hidden">
+    <g id="illustration-slot">
+      <polygon points="12.56,5.20 5.20,12.56 -5.20,12.56 -12.56,5.20 -12.56,-5.20 -5.20,-12.56 5.20,-12.56 12.56,-5.20" fill="#7F1D1D" stroke="url(#gold-mam_tep_chung_thit-jar_front_120x94)" stroke-width="0.6"/>
+      <circle cx="0" cy="0" r="11.5" fill="none" stroke="url(#gold-mam_tep_chung_thit-jar_front_120x94)" stroke-width="0.35"/>
+      <circle cx="0" cy="0" r="10.4" fill="none" stroke="#FFFBEB" stroke-width="0.2" stroke-dasharray="1.0, 0.6"/>
+      <path d="M 0,-9.6 L 1.6,-7.4 L 0,-6.2 L -1.6,-7.4 Z" fill="url(#gold-mam_tep_chung_thit-jar_front_120x94)"/>
+      <path d="M -8.5,0 L -7.0,-1.1 L -5.8,0 L -7.0,1.1 Z M 8.5,0 L 7.0,-1.1 L 5.8,0 L 7.0,1.1 Z" fill="url(#gold-mam_tep_chung_thit-jar_front_120x94)"/>
+      <text x="0" y="2.8" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-weight="bold" font-size="10.5px" fill="url(#gold-mam_tep_chung_thit-jar_front_120x94)" letter-spacing="-0.4px">AH</text>
+      <line x1="-5.5" y1="5.2" x2="5.5" y2="5.2" stroke="#FDE047" stroke-width="0.3"/>
+      <text x="0" y="7.8" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="1.85px" fill="#FEF3C7" letter-spacing="0.7px">BA LÀNG</text>
+    </g>
+  </svg>
+  <svg id="slot-center-badge" data-component="ProteinBadge" x="10.0" y="65.8" width="100" height="13.5" viewBox="0 0 100 13.5" overflow="hidden">
+    <g id="protein-badge" transform="translate(12, 0.4)">
+      <rect width="76" height="6.4" rx="3.2" fill="#7F1D1D" stroke="url(#gold-mam_tep_chung_thit-jar_front_120x94)" stroke-width="0.45"/>
+      <circle id="badge-dot-left" cx="3.8" cy="3.2" r="0.95" fill="#D97706"/>
+      <circle id="badge-dot-right" cx="72.2" cy="3.2" r="0.95" fill="#D97706"/>
+      <text id="badge-text" x="38" y="4.05" text-anchor="middle" class="badge-txt" textLength="58.5" lengthAdjust="spacingAndGlyphs">ĐỘ ĐẠM ≥ 18 gN/kg • CHƯNG THỊT BA CHỈ TUYỆT HẢO</text>
+    </g>
+    <text id="volume-text" x="50" y="11.8" text-anchor="middle" font-family="'Georgia', serif" font-weight="bold" font-size="3.1px" fill="#7F1D1D">THỂ TÍCH THỰC: 500 ML (KHỐI LƯỢNG TỊNH: 580 G)</text>
+  </svg>
+  <svg id="slot-footer-slogan" data-component="FooterSlogan" x="10.0" y="83.7" width="100" height="4" viewBox="0 0 100 4" overflow="hidden">
+    <rect x="0.2" y="0.15" width="99.6" height="3.7" rx="1.85" fill="#7F1D1D" stroke="url(#gold-mam_tep_chung_thit-jar_front_120x94)" stroke-width="0.3"/>
+    <text id="footer-slogan" x="50" y="2.65" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="1.95px" fill="#FEF3C7" letter-spacing="0.45px" textLength="92.0" lengthAdjust="spacingAndGlyphs">AN HẠNH BA LÀNG — ĐẶC SẢN MẮM TÉP CHƯNG THỊT CỔ TRUYỀN XỨ THANH</text>
+  </svg>
+</svg>

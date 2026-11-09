@@ -1,0 +1,127 @@
+{
+  "version": "v6.0.0",
+  "created_at": "2026-11-09T14:26:50Z",
+  "notes": "Added Spot Foil Gold (100% K), Spot UV Varnish, Overprint & Vector PDF/X + Gate 9 QA",
+  "qa_passed": true,
+  "qa_summary": "9/9 combinations (9/9 Gates = 100%)",
+  "hot_swap_zero_drift": true,
+  "total_files": 29,
+  "artifacts": {
+    "01_labels/mam_tep_chung_thit__bottle_1000ml_254x94.svg": {
+      "sha256": "3948cb644b0764a2",
+      "size_bytes": 16801
+    },
+    "01_labels/mam_tep_chung_thit__jar_front_120x94.svg": {
+      "sha256": "b0a1d2162d2dcfbf",
+      "size_bytes": 6702
+    },
+    "01_labels/mam_tep_chung_thit__neck_seal_120x30.svg": {
+      "sha256": "6bfd9534e8bd84ec",
+      "size_bytes": 5628
+    },
+    "01_labels/mam_tom_thuong_hang__bottle_1000ml_254x94.svg": {
+      "sha256": "948fde451723325a",
+      "size_bytes": 19775
+    },
+    "01_labels/mam_tom_thuong_hang__bottle_1000ml_254x94__minimal_sail_seal.svg": {
+      "sha256": "199fd200919f114e",
+      "size_bytes": 16657
+    },
+    "01_labels/mam_tom_thuong_hang__jar_front_120x94.svg": {
+      "sha256": "7a55e5cdfbee4d4f",
+      "size_bytes": 9761
+    },
+    "01_labels/mam_tom_thuong_hang__neck_seal_120x30.svg": {
+      "sha256": "493f766cef6db10a",
+      "size_bytes": 8792
+    },
+    "01_labels/nuoc_mam_nhi_cot__bottle_1000ml_254x94.svg": {
+      "sha256": "3ac745b685f723d1",
+      "size_bytes": 19407
+    },
+    "01_labels/nuoc_mam_nhi_cot__jar_front_120x94.svg": {
+      "sha256": "6e54f496dd30f86b",
+      "size_bytes": 9286
+    },
+    "01_labels/nuoc_mam_nhi_cot__neck_seal_120x30.svg": {
+      "sha256": "1196299ef50d14b7",
+      "size_bytes": 8440
+    },
+    "02_prepress_proofs/mam_tep_chung_thit__prepress_284x124mm.svg": {
+      "sha256": "f9d432669ddb56e2",
+      "size_bytes": 23017
+    },
+    "02_prepress_proofs/mam_tom_thuong_hang__prepress_284x124mm.svg": {
+      "sha256": "8b08a51d138f0db6",
+      "size_bytes": 25993
+    },
+    "02_prepress_proofs/nuoc_mam_nhi_cot__prepress_284x124mm.svg": {
+      "sha256": "d5057474a8bbbc95",
+      "size_bytes": 25619
+    },
+    "03_box_dielines/mam_tep_chung_thit__gift_box_dieline_274x194mm.svg": {
+      "sha256": "b77941f34855aa52",
+      "size_bytes": 23322
+    },
+    "03_box_dielines/mam_tom_thuong_hang__gift_box_dieline_274x194mm.svg": {
+      "sha256": "ed287e99fa35c027",
+      "size_bytes": 26365
+    },
+    "03_box_dielines/nuoc_mam_nhi_cot__gift_box_dieline_274x194mm.svg": {
+      "sha256": "0247ea65a755eaef",
+      "size_bytes": 25959
+    },
+    "04_spot_separations/mam_tep_chung_thit__overprint_composite_284x124mm.svg": {
+      "sha256": "a122c66300fe89fc",
+      "size_bytes": 34105
+    },
+    "04_spot_separations/mam_tep_chung_thit__spot_foil_gold_284x124mm.svg": {
+      "sha256": "dff8a0a430bb4881",
+      "size_bytes": 10647
+    },
+    "04_spot_separations/mam_tep_chung_thit__spot_uv_varnish_284x124mm.svg": {
+      "sha256": "cfacb4c755b5c87a",
+      "size_bytes": 6134
+    },
+    "04_spot_separations/mam_tom_thuong_hang__overprint_composite_284x124mm.svg": {
+      "sha256": "3d0a76abbe25c100",
+      "size_bytes": 37081
+    },
+    "04_spot_separations/mam_tom_thuong_hang__spot_foil_gold_284x124mm.svg": {
+      "sha256": "ff675116ef0c9d69",
+      "size_bytes": 10649
+    },
+    "04_spot_separations/mam_tom_thuong_hang__spot_uv_varnish_284x124mm.svg": {
+      "sha256": "81654e98ab68fb40",
+      "size_bytes": 6136
+    },
+    "04_spot_separations/nuoc_mam_nhi_cot__overprint_composite_284x124mm.svg": {
+      "sha256": "cb49837e48379261",
+      "size_bytes": 36707
+    },
+    "04_spot_separations/nuoc_mam_nhi_cot__spot_foil_gold_284x124mm.svg": {
+      "sha256": "cb5b21cb51afa350",
+      "size_bytes": 10643
+    },
+    "04_spot_separations/nuoc_mam_nhi_cot__spot_uv_varnish_284x124mm.svg": {
+      "sha256": "3a702083ab683743",
+      "size_bytes": 6130
+    },
+    "05_vector_pdf/mam_tep_chung_thit__prepress_vector_284x124mm.pdf": {
+      "sha256": "dc8bc888cb446b02",
+      "size_bytes": 3908
+    },
+    "05_vector_pdf/mam_tom_thuong_hang__prepress_vector_284x124mm.pdf": {
+      "sha256": "a9609bb962b24e92",
+      "size_bytes": 3909
+    },
+    "05_vector_pdf/nuoc_mam_nhi_cot__prepress_vector_284x124mm.pdf": {
+      "sha256": "4675472627b5da4b",
+      "size_bytes": 3906
+    },
+    "06_qa_reports/qa_9gate_report.json": {
+      "sha256": "ee0df7d52580edc8",
+      "size_bytes": 9543
+    }
+  }
+}

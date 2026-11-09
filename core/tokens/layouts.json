@@ -1,0 +1,42 @@
+{
+  "bottle_1000ml_254x94": {
+    "id": "bottle_1000ml_254x94",
+    "name": "Nhãn Thân Chai 1 Lít (254x94mm - 3 Cột 9 Slots)",
+    "canvas": { "w": 254.0, "h": 94.0, "bleed": 2.0, "safe_margin": 4.5 },
+    "dividers": [68.0, 186.0],
+    "slots": {
+      "slot-left-tech":     { "x": 10.5,  "y": 10.0, "w": 54.0,  "h": 30.5 },
+      "slot-left-nutri":    { "x": 10.5,  "y": 41.2, "w": 54.0,  "h": 20.0 },
+      "slot-left-warn":     { "x": 10.5,  "y": 62.5, "w": 54.0,  "h": 15.0 },
+      "slot-center-header": { "x": 70.0,  "y": 8.8,  "w": 114.0, "h": 26.2 },
+      "slot-center-art":    { "x": 112.0, "y": 35.5, "w": 30.0,  "h": 29.5 },
+      "slot-center-badge":  { "x": 77.0,  "y": 65.8, "w": 100.0, "h": 13.5 },
+      "slot-right-guide":   { "x": 189.5, "y": 10.0, "w": 54.0,  "h": 51.5 },
+      "slot-right-barcode": { "x": 189.5, "y": 62.5, "w": 54.0,  "h": 15.5 },
+      "slot-footer-slogan": { "x": 45.0,  "y": 83.7, "w": 164.0, "h": 4.0 }
+    }
+  },
+  "jar_front_120x94": {
+    "id": "jar_front_120x94",
+    "name": "Nhãn Mặt Trước Hũ Sành / Hộp Quà (120x94mm - 4 Slots Trung Tâm)",
+    "canvas": { "w": 120.0, "h": 94.0, "bleed": 2.0, "safe_margin": 4.5 },
+    "dividers": [],
+    "slots": {
+      "slot-center-header": { "x": 8.0,  "y": 8.8,  "w": 104.0, "h": 26.2 },
+      "slot-center-art":    { "x": 45.0, "y": 35.5, "w": 30.0,  "h": 29.5 },
+      "slot-center-badge":  { "x": 10.0, "y": 65.8, "w": 100.0, "h": 13.5 },
+      "slot-footer-slogan": { "x": 10.0, "y": 83.7, "w": 100.0, "h": 4.0 }
+    }
+  },
+  "neck_seal_120x30": {
+    "id": "neck_seal_120x30",
+    "name": "Tem Cổ Chai Niêm Phong (120x30mm - 3 Slots Ngang)",
+    "canvas": { "w": 120.0, "h": 30.0, "bleed": 1.5, "safe_margin": 3.0 },
+    "dividers": [36.0, 84.0],
+    "slots": {
+      "slot-neck-left":   { "x": 6.0,  "y": 5.5, "w": 28.0, "h": 19.0 },
+      "slot-center-art":  { "x": 50.5, "y": 5.5, "w": 19.0, "h": 19.0 },
+      "slot-neck-right":  { "x": 86.0, "y": 5.5, "w": 28.0, "h": 19.0 }
+    }
+  }
+}

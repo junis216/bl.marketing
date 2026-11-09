@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="spot-uv-varnish-mam_tom_thuong_hang" data-separation-plate="SPOT_UV_VARNISH" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 124" width="284mm" height="124mm">
+  <rect x="0" y="0" width="284" height="124" fill="#FFFFFF"/>
+  <rect x="1.5" y="1.5" width="281" height="121" fill="none" stroke="#EC008C" stroke-width="0.25" stroke-dasharray="2, 1"/>
+
+  <g id="plate-header-spec" font-family="monospace" fill="#831843">
+    <rect x="17" y="4.5" width="44" height="5.2" fill="#EC008C"/>
+    <text x="39" y="7.8" text-anchor="middle" font-weight="bold" font-size="2.1px" fill="#FFFFFF">PLATE: SPOT UV VARNISH (100%)</text>
+    <text x="64" y="7.5" font-weight="bold" font-size="1.95px">KHUÔN LỤA PHỦ UV ĐỊNH HÌNH BÓNG • SKU: MAM_TOM_THUONG_HANG</text>
+    <text x="64" y="10.5" font-size="1.65px">MÀU HỒNG (100% SPOT UV) = PHỦ BÓNG NỔI • KHUNG XANH ĐỨT NÉT = VÙNG CẤM PHỦ UV (MÃ VẠCH &amp; IN DATE)</text>
+  </g>
+
+  <!-- Selective UV Varnish Zones (Translated by Label Offset ox=15, oy=15) -->
+  <g id="spot-uv-active-zones" transform="translate(15, 15)" fill="#EC008C">
+    <!-- UV Zone 1: Brand Name & Main Product Title Block (x=76..178, y=10..30) -->
+    <rect id="uv-zone-brand-header" data-uv-zone="true" x="78.0" y="11.0" width="98.0" height="20.5" rx="2.0"/>
+
+    <!-- UV Zone 2: Central Woodcut Medallion (cx=127, cy=52.8, r=20.8 -> bbox x=106.2..147.8, y=32.0..73.6) -->
+    <circle id="uv-zone-center-emblem" data-uv-zone="true" cx="127.0" cy="52.8" r="20.5"/>
+
+    <!-- UV Zone 3: Protein Badge Pill (x=89.0..165.0, y=72.9..79.3) -->
+    <rect id="uv-zone-protein-badge" data-uv-zone="true" x="89.0" y="72.9" width="76.0" height="6.4" rx="3.2"/>
+
+    <!-- UV Zone 4: Left Nutrition Table Header Ribbon (x=8.15..61.65, y=40.15..44.55) -->
+    <rect id="uv-zone-nutri-header" data-uv-zone="true" x="8.15" y="40.15" width="53.5" height="4.4" rx="0.6"/>
+
+    <!-- UV Zone 5: Top & Bottom Heritage Bands (x=0..254, y=0..2.8 and y=91.2..94.0) -->
+    <rect id="uv-zone-top-band" data-uv-zone="true" x="0.0" y="0.0" width="254.0" height="2.8"/>
+    <rect id="uv-zone-bottom-band" data-uv-zone="true" x="0.0" y="91.2" width="254.0" height="2.8"/>
+  </g>
+
+  <!-- Mandatory Non-UV Keep-Out Zones (Translated by Label Offset ox=15, oy=15) -->
+  <g id="spot-uv-keepout-zones" transform="translate(15, 15)" fill="none">
+    <!-- Keep-Out 1: MFG Date / Lot Code Inkjet Stamping Area (Right Column y=33..42 in label coords) -->
+    <rect id="inkjet-date-keepout-zone" data-uv-keepout="true" x="191.5" y="32.5" width="54.0" height="9.5" stroke="#0284C7" stroke-width="0.35" stroke-dasharray="1.2, 0.8"/>
+    <text x="218.5" y="37.8" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="1.65px" fill="#0369A1">NO-UV: VÙNG IN DATE LASER/INKJET</text>
+
+    <!-- Keep-Out 2: GS1 EAN-13 Barcode Scannable Quiet Zone (Right Column x=206..245, y=62..76 in label coords) -->
+    <rect id="barcode-keepout-zone" data-uv-keepout="true" x="206.0" y="61.5" width="39.5" height="14.5" stroke="#0284C7" stroke-width="0.35" stroke-dasharray="1.2, 0.8"/>
+    <text x="225.75" y="69.2" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="1.55px" fill="#0369A1">NO-UV: CHỐNG LÓA MÃ VẠCH EAN-13</text>
+  </g>
+
+  
+  <g id="prepress-crop-marks" stroke="#EC008C" stroke-width="0.25" fill="none">
+    <line x1="17" y1="6.5" x2="17" y2="13.5"/>
+    <line x1="6.5" y1="17" x2="13.5" y2="17"/>
+    <line x1="267" y1="6.5" x2="267" y2="13.5"/>
+    <line x1="270.5" y1="17" x2="277.5" y2="17"/>
+    <line x1="17" y1="110.5" x2="17" y2="117.5"/>
+    <line x1="6.5" y1="107" x2="13.5" y2="107"/>
+    <line x1="267" y1="110.5" x2="267" y2="117.5"/>
+    <line x1="270.5" y1="107" x2="277.5" y2="107"/>
+    <rect id="trim-box-guide" x="17" y="17" width="250" height="90" stroke="#64748B" stroke-width="0.18" stroke-dasharray="1.8, 1.2"/>
+  </g>
+  <g id="prepress-registration-marks">
+    
+      <g class="reg-mark" data-cx="142.0" data-cy="8.5" transform="translate(142.0,8.5)" stroke="#EC008C" stroke-width="0.22" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#EC008C" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+      <g class="reg-mark" data-cx="142.0" data-cy="115.5" transform="translate(142.0,115.5)" stroke="#EC008C" stroke-width="0.22" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#EC008C" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+      <g class="reg-mark" data-cx="8.5" data-cy="62.0" transform="translate(8.5,62.0)" stroke="#EC008C" stroke-width="0.22" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#EC008C" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+      <g class="reg-mark" data-cx="275.5" data-cy="62.0" transform="translate(275.5,62.0)" stroke="#EC008C" stroke-width="0.22" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#EC008C" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+  </g>
+</svg>

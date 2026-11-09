@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="spot-foil-gold-mam_tep_chung_thit" data-separation-plate="SPOT_FOIL_GOLD" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 124" width="284mm" height="124mm">
+  <rect x="0" y="0" width="284" height="124" fill="#FFFFFF"/>
+  <rect x="1.5" y="1.5" width="281" height="121" fill="none" stroke="#000000" stroke-width="0.25" stroke-dasharray="2, 1"/>
+
+  <g id="plate-header-spec" font-family="monospace" fill="#000000">
+    <rect x="17" y="4.5" width="42" height="5.2" fill="#000000"/>
+    <text x="38" y="7.8" text-anchor="middle" font-weight="bold" font-size="2.1px" fill="#FFFFFF">PLATE: SPOT FOIL GOLD (100% K)</text>
+    <text x="62" y="7.5" font-weight="bold" font-size="1.95px">KHUÔN KẼM ÉP KIM VÀNG NHŨ 24K • SKU: MAM_TEP_CHUNG_THIT</text>
+    <text x="62" y="10.5" font-size="1.65px">CHẾ ĐỘ: 100% SOLID BLACK = VÙNG ÉP NHŨ • NHIỆT ĐỘ ÉP: 115-125°C • LỰC ÉP: 4.5 BAR</text>
+  </g>
+
+  <g id="foil-die-artwork" transform="translate(15, 15)">
+    <!-- 1. Outer & Inner Imperial Filigree Borders -->
+    <rect id="foil-border-outer" x="3.8" y="3.8" width="246.4" height="86.4" fill="none" stroke="#000000" stroke-width="0.75"/>
+    <rect id="foil-border-inner" x="5.0" y="5.0" width="244" height="84" fill="none" stroke="#000000" stroke-width="0.32"/>
+    
+      <g class="foil-corner-ornament" transform="translate(4.6,4.6) scale(1,1)" stroke="#000000" fill="none">
+        <path d="M 0,12 L 0,0 L 12,0" stroke-width="0.85"/>
+        <path d="M 2.2,9.5 L 2.2,2.2 L 9.5,2.2" stroke-width="0.45"/>
+        <rect x="0.8" y="0.8" width="2.8" height="2.8" fill="#000000" stroke="none"/>
+        <path d="M 4.2,0.8 L 8.5,0.8 M 0.8,4.2 L 0.8,8.5" stroke-width="0.4"/>
+        <circle cx="5.2" cy="5.2" r="0.9" fill="#000000" stroke="none"/>
+      </g>
+      <g class="foil-corner-ornament" transform="translate(249.4,4.6) scale(-1,1)" stroke="#000000" fill="none">
+        <path d="M 0,12 L 0,0 L 12,0" stroke-width="0.85"/>
+        <path d="M 2.2,9.5 L 2.2,2.2 L 9.5,2.2" stroke-width="0.45"/>
+        <rect x="0.8" y="0.8" width="2.8" height="2.8" fill="#000000" stroke="none"/>
+        <path d="M 4.2,0.8 L 8.5,0.8 M 0.8,4.2 L 0.8,8.5" stroke-width="0.4"/>
+        <circle cx="5.2" cy="5.2" r="0.9" fill="#000000" stroke="none"/>
+      </g>
+      <g class="foil-corner-ornament" transform="translate(4.6,89.4) scale(1,-1)" stroke="#000000" fill="none">
+        <path d="M 0,12 L 0,0 L 12,0" stroke-width="0.85"/>
+        <path d="M 2.2,9.5 L 2.2,2.2 L 9.5,2.2" stroke-width="0.45"/>
+        <rect x="0.8" y="0.8" width="2.8" height="2.8" fill="#000000" stroke="none"/>
+        <path d="M 4.2,0.8 L 8.5,0.8 M 0.8,4.2 L 0.8,8.5" stroke-width="0.4"/>
+        <circle cx="5.2" cy="5.2" r="0.9" fill="#000000" stroke="none"/>
+      </g>
+      <g class="foil-corner-ornament" transform="translate(249.4,89.4) scale(-1,-1)" stroke="#000000" fill="none">
+        <path d="M 0,12 L 0,0 L 12,0" stroke-width="0.85"/>
+        <path d="M 2.2,9.5 L 2.2,2.2 L 9.5,2.2" stroke-width="0.45"/>
+        <rect x="0.8" y="0.8" width="2.8" height="2.8" fill="#000000" stroke="none"/>
+        <path d="M 4.2,0.8 L 8.5,0.8 M 0.8,4.2 L 0.8,8.5" stroke-width="0.4"/>
+        <circle cx="5.2" cy="5.2" r="0.9" fill="#000000" stroke="none"/>
+      </g>
+
+    <!-- 2. Column Filigree Dividers -->
+    <line id="foil-divider-left" x1="65.0" y1="6.5" x2="65.0" y2="87.5" stroke="#000000" stroke-width="0.42" stroke-dasharray="1.4, 0.7"/>
+    <line id="foil-divider-right" x1="189.0" y1="6.5" x2="189.0" y2="87.5" stroke="#000000" stroke-width="0.42" stroke-dasharray="1.4, 0.7"/>
+
+    <!-- 3. Center Header Heritage Crest & Ornamental Filigree -->
+    <g id="foil-zone-header" transform="translate(70.0, 6.8)">
+      <path d="M 32,4.2 L 48,4.2 M 66,4.2 L 82,4.2" stroke="#000000" stroke-width="0.45"/>
+      <polygon points="57,1.8 57.8,3.4 59.5,3.4 58.1,4.4 58.6,6.0 57,5.0 55.4,6.0 55.9,4.4 54.5,3.4 56.2,3.4" fill="#000000"/>
+      <path d="M 18,13.2 L 96,13.2" stroke="#000000" stroke-width="0.48"/>
+      <circle cx="18" cy="13.2" r="0.9" fill="#000000"/>
+      <circle cx="57" cy="13.2" r="1.2" fill="#000000"/>
+      <circle cx="96" cy="13.2" r="0.9" fill="#000000"/>
+    </g>
+
+    <!-- 4. Central Woodcut Medallion Gold Rim, Sunburst & Waves Crest -->
+    <g id="foil-zone-center-medallion" transform="translate(127.0, 52.8)">
+      <circle id="foil-medallion-outer-ring" cx="0" cy="0" r="20.8" fill="none" stroke="#000000" stroke-width="0.95"/>
+      <circle id="foil-medallion-inner-ring" cx="0" cy="0" r="15.8" fill="none" stroke="#000000" stroke-width="0.45"/>
+      <line x1="16.00" y1="0.00" x2="20.20" y2="0.00" stroke="#000000" stroke-width="0.38"/><line x1="15.45" y1="4.14" x2="19.51" y2="5.23" stroke="#000000" stroke-width="0.38"/><line x1="13.86" y1="8.00" x2="17.49" y2="10.10" stroke="#000000" stroke-width="0.38"/><line x1="11.31" y1="11.31" x2="14.28" y2="14.28" stroke="#000000" stroke-width="0.38"/><line x1="8.00" y1="13.86" x2="10.10" y2="17.49" stroke="#000000" stroke-width="0.38"/><line x1="4.14" y1="15.45" x2="5.23" y2="19.51" stroke="#000000" stroke-width="0.38"/><line x1="0.00" y1="16.00" x2="0.00" y2="20.20" stroke="#000000" stroke-width="0.38"/><line x1="-4.14" y1="15.45" x2="-5.23" y2="19.51" stroke="#000000" stroke-width="0.38"/><line x1="-8.00" y1="13.86" x2="-10.10" y2="17.49" stroke="#000000" stroke-width="0.38"/><line x1="-11.31" y1="11.31" x2="-14.28" y2="14.28" stroke="#000000" stroke-width="0.38"/><line x1="-13.86" y1="8.00" x2="-17.49" y2="10.10" stroke="#000000" stroke-width="0.38"/><line x1="-15.45" y1="4.14" x2="-19.51" y2="5.23" stroke="#000000" stroke-width="0.38"/><line x1="-16.00" y1="0.00" x2="-20.20" y2="0.00" stroke="#000000" stroke-width="0.38"/><line x1="-15.45" y1="-4.14" x2="-19.51" y2="-5.23" stroke="#000000" stroke-width="0.38"/><line x1="-13.86" y1="-8.00" x2="-17.49" y2="-10.10" stroke="#000000" stroke-width="0.38"/><line x1="-11.31" y1="-11.31" x2="-14.28" y2="-14.28" stroke="#000000" stroke-width="0.38"/><line x1="-8.00" y1="-13.86" x2="-10.10" y2="-17.49" stroke="#000000" stroke-width="0.38"/><line x1="-4.14" y1="-15.45" x2="-5.23" y2="-19.51" stroke="#000000" stroke-width="0.38"/><line x1="-0.00" y1="-16.00" x2="-0.00" y2="-20.20" stroke="#000000" stroke-width="0.38"/><line x1="4.14" y1="-15.45" x2="5.23" y2="-19.51" stroke="#000000" stroke-width="0.38"/><line x1="8.00" y1="-13.86" x2="10.10" y2="-17.49" stroke="#000000" stroke-width="0.38"/><line x1="11.31" y1="-11.31" x2="14.28" y2="-14.28" stroke="#000000" stroke-width="0.38"/><line x1="13.86" y1="-8.00" x2="17.49" y2="-10.10" stroke="#000000" stroke-width="0.38"/><line x1="15.45" y1="-4.14" x2="19.51" y2="-5.23" stroke="#000000" stroke-width="0.38"/>
+      <circle cx="-18.2" cy="0" r="1.1" fill="#000000"/>
+      <circle cx="18.2" cy="0" r="1.1" fill="#000000"/>
+      <circle cx="0" cy="-18.2" r="1.1" fill="#000000"/>
+      <circle cx="0" cy="18.2" r="1.1" fill="#000000"/>
+      <path id="foil-heritage-scroll-rim" d="M -21,14.5 Q 0,19.2 21,14.5 L 19.5,18.2 Q 0,22.5 -19.5,18.2 Z" fill="none" stroke="#000000" stroke-width="0.55"/>
+    </g>
+
+    <!-- 5. Protein Badge Metallic Rim & Gold Studs -->
+    <g id="foil-zone-protein-badge" transform="translate(89.0, 72.9)">
+      <rect id="foil-badge-rim" x="0" y="0" width="76.0" height="6.4" rx="3.2" fill="none" stroke="#000000" stroke-width="0.65"/>
+      <circle id="foil-badge-dot-left" cx="3.8" cy="3.2" r="1.15" fill="#000000"/>
+      <circle id="foil-badge-dot-right" cx="72.2" cy="3.2" r="1.15" fill="#000000"/>
+    </g>
+
+    <!-- 6. Footer Slogan Gold Capsule Rim -->
+    <g id="foil-zone-footer-rim" transform="translate(69.0, 84.8)">
+      <rect x="0.2" y="0.15" width="115.6" height="3.5" rx="1.75" fill="none" stroke="#000000" stroke-width="0.45"/>
+    </g>
+  </g>
+
+  
+  <g id="prepress-crop-marks" stroke="#000000" stroke-width="0.25" fill="none">
+    <line x1="17" y1="6.5" x2="17" y2="13.5"/>
+    <line x1="6.5" y1="17" x2="13.5" y2="17"/>
+    <line x1="267" y1="6.5" x2="267" y2="13.5"/>
+    <line x1="270.5" y1="17" x2="277.5" y2="17"/>
+    <line x1="17" y1="110.5" x2="17" y2="117.5"/>
+    <line x1="6.5" y1="107" x2="13.5" y2="107"/>
+    <line x1="267" y1="110.5" x2="267" y2="117.5"/>
+    <line x1="270.5" y1="107" x2="277.5" y2="107"/>
+    <rect id="trim-box-guide" x="17" y="17" width="250" height="90" stroke="#64748B" stroke-width="0.18" stroke-dasharray="1.8, 1.2"/>
+  </g>
+  <g id="prepress-registration-marks">
+    
+      <g class="reg-mark" data-cx="142.0" data-cy="8.5" transform="translate(142.0,8.5)" stroke="#000000" stroke-width="0.22" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#000000" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+      <g class="reg-mark" data-cx="142.0" data-cy="115.5" transform="translate(142.0,115.5)" stroke="#000000" stroke-width="0.22" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#000000" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+      <g class="reg-mark" data-cx="8.5" data-cy="62.0" transform="translate(8.5,62.0)" stroke="#000000" stroke-width="0.22" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#000000" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+      <g class="reg-mark" data-cx="275.5" data-cy="62.0" transform="translate(275.5,62.0)" stroke="#000000" stroke-width="0.22" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#000000" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+  </g>
+</svg>
