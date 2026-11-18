@@ -1,0 +1,288 @@
+{
+  "engine_version": "6.1-structured",
+  "gates_per_combination": 9,
+  "overall_passed": true,
+  "passed_combinations": 9,
+  "total_combinations": 9,
+  "matrix_results": [
+    {
+      "sku": "mam_tom_thuong_hang",
+      "layout": "bottle_1000ml_254x94",
+      "all_passed": true,
+      "gates_passed": 9,
+      "gates_total": 9,
+      "score": 100.0,
+      "sub_svgs_checked": 9,
+      "texts_checked": 46,
+      "contrast_ratio": 16.22,
+      "decoded_ean13": "8938509123017",
+      "gate9_details": {
+        "passed": true,
+        "reg_aligned": true,
+        "foil_zones_verified": 6,
+        "uv_keepout_collisions": 0,
+        "parametric_aligned": true,
+        "vector_pdf_valid": true
+      },
+      "gates": {
+        "Gate 1 (DOM Text Clipping & Auto-Fit)": true,
+        "Gate 2 (AABB Slot & Sibling Clearance)": true,
+        "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode)": true,
+        "Gate 4 (WCAG AAA Contrast >= 7.0:1)": true,
+        "Gate 5 (Parametric Aspect-Ratio Lock)": true,
+        "Gate 6 (24/24 Semantic ID Completeness)": true,
+        "Gate 7 (Prepress Crop/Reg & Box Dieline)": true,
+        "Gate 8 (SHA-256 Zero Side-Effects Lock)": true,
+        "Gate 9 (Spot Foil Gold, Spot UV Keep-Out & Vector PDF/X)": true
+      }
+    },
+    {
+      "sku": "mam_tom_thuong_hang",
+      "layout": "jar_front_120x94",
+      "all_passed": true,
+      "gates_passed": 9,
+      "gates_total": 9,
+      "score": 100.0,
+      "sub_svgs_checked": 4,
+      "texts_checked": 7,
+      "contrast_ratio": 16.22,
+      "decoded_ean13": "N/A",
+      "gate9_details": {
+        "passed": true,
+        "reg_aligned": true,
+        "foil_zones_verified": 6,
+        "uv_keepout_collisions": 0,
+        "parametric_aligned": true,
+        "vector_pdf_valid": true
+      },
+      "gates": {
+        "Gate 1 (DOM Text Clipping & Auto-Fit)": true,
+        "Gate 2 (AABB Slot & Sibling Clearance)": true,
+        "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode)": true,
+        "Gate 4 (WCAG AAA Contrast >= 7.0:1)": true,
+        "Gate 5 (Parametric Aspect-Ratio Lock)": true,
+        "Gate 6 (24/24 Semantic ID Completeness)": true,
+        "Gate 7 (Prepress Crop/Reg & Box Dieline)": true,
+        "Gate 8 (SHA-256 Zero Side-Effects Lock)": true,
+        "Gate 9 (Spot Foil Gold, Spot UV Keep-Out & Vector PDF/X)": true
+      }
+    },
+    {
+      "sku": "mam_tom_thuong_hang",
+      "layout": "neck_seal_120x30",
+      "all_passed": true,
+      "gates_passed": 9,
+      "gates_total": 9,
+      "score": 100.0,
+      "sub_svgs_checked": 3,
+      "texts_checked": 6,
+      "contrast_ratio": 16.22,
+      "decoded_ean13": "N/A",
+      "gate9_details": {
+        "passed": true,
+        "reg_aligned": true,
+        "foil_zones_verified": 6,
+        "uv_keepout_collisions": 0,
+        "parametric_aligned": true,
+        "vector_pdf_valid": true
+      },
+      "gates": {
+        "Gate 1 (DOM Text Clipping & Auto-Fit)": true,
+        "Gate 2 (AABB Slot & Sibling Clearance)": true,
+        "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode)": true,
+        "Gate 4 (WCAG AAA Contrast >= 7.0:1)": true,
+        "Gate 5 (Parametric Aspect-Ratio Lock)": true,
+        "Gate 6 (24/24 Semantic ID Completeness)": true,
+        "Gate 7 (Prepress Crop/Reg & Box Dieline)": true,
+        "Gate 8 (SHA-256 Zero Side-Effects Lock)": true,
+        "Gate 9 (Spot Foil Gold, Spot UV Keep-Out & Vector PDF/X)": true
+      }
+    },
+    {
+      "sku": "nuoc_mam_nhi_cot",
+      "layout": "bottle_1000ml_254x94",
+      "all_passed": true,
+      "gates_passed": 9,
+      "gates_total": 9,
+      "score": 100.0,
+      "sub_svgs_checked": 9,
+      "texts_checked": 46,
+      "contrast_ratio": 17.57,
+      "decoded_ean13": "8938509123024",
+      "gate9_details": {
+        "passed": true,
+        "reg_aligned": true,
+        "foil_zones_verified": 6,
+        "uv_keepout_collisions": 0,
+        "parametric_aligned": true,
+        "vector_pdf_valid": true
+      },
+      "gates": {
+        "Gate 1 (DOM Text Clipping & Auto-Fit)": true,
+        "Gate 2 (AABB Slot & Sibling Clearance)": true,
+        "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode)": true,
+        "Gate 4 (WCAG AAA Contrast >= 7.0:1)": true,
+        "Gate 5 (Parametric Aspect-Ratio Lock)": true,
+        "Gate 6 (24/24 Semantic ID Completeness)": true,
+        "Gate 7 (Prepress Crop/Reg & Box Dieline)": true,
+        "Gate 8 (SHA-256 Zero Side-Effects Lock)": true,
+        "Gate 9 (Spot Foil Gold, Spot UV Keep-Out & Vector PDF/X)": true
+      }
+    },
+    {
+      "sku": "nuoc_mam_nhi_cot",
+      "layout": "jar_front_120x94",
+      "all_passed": true,
+      "gates_passed": 9,
+      "gates_total": 9,
+      "score": 100.0,
+      "sub_svgs_checked": 4,
+      "texts_checked": 7,
+      "contrast_ratio": 17.57,
+      "decoded_ean13": "N/A",
+      "gate9_details": {
+        "passed": true,
+        "reg_aligned": true,
+        "foil_zones_verified": 6,
+        "uv_keepout_collisions": 0,
+        "parametric_aligned": true,
+        "vector_pdf_valid": true
+      },
+      "gates": {
+        "Gate 1 (DOM Text Clipping & Auto-Fit)": true,
+        "Gate 2 (AABB Slot & Sibling Clearance)": true,
+        "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode)": true,
+        "Gate 4 (WCAG AAA Contrast >= 7.0:1)": true,
+        "Gate 5 (Parametric Aspect-Ratio Lock)": true,
+        "Gate 6 (24/24 Semantic ID Completeness)": true,
+        "Gate 7 (Prepress Crop/Reg & Box Dieline)": true,
+        "Gate 8 (SHA-256 Zero Side-Effects Lock)": true,
+        "Gate 9 (Spot Foil Gold, Spot UV Keep-Out & Vector PDF/X)": true
+      }
+    },
+    {
+      "sku": "nuoc_mam_nhi_cot",
+      "layout": "neck_seal_120x30",
+      "all_passed": true,
+      "gates_passed": 9,
+      "gates_total": 9,
+      "score": 100.0,
+      "sub_svgs_checked": 3,
+      "texts_checked": 6,
+      "contrast_ratio": 17.57,
+      "decoded_ean13": "N/A",
+      "gate9_details": {
+        "passed": true,
+        "reg_aligned": true,
+        "foil_zones_verified": 6,
+        "uv_keepout_collisions": 0,
+        "parametric_aligned": true,
+        "vector_pdf_valid": true
+      },
+      "gates": {
+        "Gate 1 (DOM Text Clipping & Auto-Fit)": true,
+        "Gate 2 (AABB Slot & Sibling Clearance)": true,
+        "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode)": true,
+        "Gate 4 (WCAG AAA Contrast >= 7.0:1)": true,
+        "Gate 5 (Parametric Aspect-Ratio Lock)": true,
+        "Gate 6 (24/24 Semantic ID Completeness)": true,
+        "Gate 7 (Prepress Crop/Reg & Box Dieline)": true,
+        "Gate 8 (SHA-256 Zero Side-Effects Lock)": true,
+        "Gate 9 (Spot Foil Gold, Spot UV Keep-Out & Vector PDF/X)": true
+      }
+    },
+    {
+      "sku": "mam_tep_chung_thit",
+      "layout": "bottle_1000ml_254x94",
+      "all_passed": true,
+      "gates_passed": 9,
+      "gates_total": 9,
+      "score": 100.0,
+      "sub_svgs_checked": 9,
+      "texts_checked": 48,
+      "contrast_ratio": 16.86,
+      "decoded_ean13": "8938509123031",
+      "gate9_details": {
+        "passed": true,
+        "reg_aligned": true,
+        "foil_zones_verified": 6,
+        "uv_keepout_collisions": 0,
+        "parametric_aligned": true,
+        "vector_pdf_valid": true
+      },
+      "gates": {
+        "Gate 1 (DOM Text Clipping & Auto-Fit)": true,
+        "Gate 2 (AABB Slot & Sibling Clearance)": true,
+        "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode)": true,
+        "Gate 4 (WCAG AAA Contrast >= 7.0:1)": true,
+        "Gate 5 (Parametric Aspect-Ratio Lock)": true,
+        "Gate 6 (24/24 Semantic ID Completeness)": true,
+        "Gate 7 (Prepress Crop/Reg & Box Dieline)": true,
+        "Gate 8 (SHA-256 Zero Side-Effects Lock)": true,
+        "Gate 9 (Spot Foil Gold, Spot UV Keep-Out & Vector PDF/X)": true
+      }
+    },
+    {
+      "sku": "mam_tep_chung_thit",
+      "layout": "jar_front_120x94",
+      "all_passed": true,
+      "gates_passed": 9,
+      "gates_total": 9,
+      "score": 100.0,
+      "sub_svgs_checked": 4,
+      "texts_checked": 9,
+      "contrast_ratio": 16.86,
+      "decoded_ean13": "N/A",
+      "gate9_details": {
+        "passed": true,
+        "reg_aligned": true,
+        "foil_zones_verified": 6,
+        "uv_keepout_collisions": 0,
+        "parametric_aligned": true,
+        "vector_pdf_valid": true
+      },
+      "gates": {
+        "Gate 1 (DOM Text Clipping & Auto-Fit)": true,
+        "Gate 2 (AABB Slot & Sibling Clearance)": true,
+        "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode)": true,
+        "Gate 4 (WCAG AAA Contrast >= 7.0:1)": true,
+        "Gate 5 (Parametric Aspect-Ratio Lock)": true,
+        "Gate 6 (24/24 Semantic ID Completeness)": true,
+        "Gate 7 (Prepress Crop/Reg & Box Dieline)": true,
+        "Gate 8 (SHA-256 Zero Side-Effects Lock)": true,
+        "Gate 9 (Spot Foil Gold, Spot UV Keep-Out & Vector PDF/X)": true
+      }
+    },
+    {
+      "sku": "mam_tep_chung_thit",
+      "layout": "neck_seal_120x30",
+      "all_passed": true,
+      "gates_passed": 9,
+      "gates_total": 9,
+      "score": 100.0,
+      "sub_svgs_checked": 3,
+      "texts_checked": 8,
+      "contrast_ratio": 16.86,
+      "decoded_ean13": "N/A",
+      "gate9_details": {
+        "passed": true,
+        "reg_aligned": true,
+        "foil_zones_verified": 6,
+        "uv_keepout_collisions": 0,
+        "parametric_aligned": true,
+        "vector_pdf_valid": true
+      },
+      "gates": {
+        "Gate 1 (DOM Text Clipping & Auto-Fit)": true,
+        "Gate 2 (AABB Slot & Sibling Clearance)": true,
+        "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode)": true,
+        "Gate 4 (WCAG AAA Contrast >= 7.0:1)": true,
+        "Gate 5 (Parametric Aspect-Ratio Lock)": true,
+        "Gate 6 (24/24 Semantic ID Completeness)": true,
+        "Gate 7 (Prepress Crop/Reg & Box Dieline)": true,
+        "Gate 8 (SHA-256 Zero Side-Effects Lock)": true,
+        "Gate 9 (Spot Foil Gold, Spot UV Keep-Out & Vector PDF/X)": true
+      }
+    }
+  ]
+}

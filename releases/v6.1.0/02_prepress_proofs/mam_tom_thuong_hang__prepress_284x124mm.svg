@@ -1,0 +1,215 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="prepress-sheet-mam_tom_thuong_hang" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 284 124" width="284mm" height="124mm">
+  <rect x="0" y="0" width="284" height="124" fill="#F1F5F9"/>
+  <rect x="1.5" y="1.5" width="281" height="121" fill="none" stroke="#94A3B8" stroke-width="0.25" stroke-dasharray="2, 1"/>
+  <g id="prepress-color-bars">
+    <rect x="17.0" y="5.2" width="8.2" height="3.8" fill="#00AEEF" stroke="#1E293B" stroke-width="0.18"/><text x="21.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">C100</text><rect x="26.0" y="5.2" width="8.2" height="3.8" fill="#7FD4F5" stroke="#1E293B" stroke-width="0.18"/><text x="30.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">C50</text><rect x="35.0" y="5.2" width="8.2" height="3.8" fill="#EC008C" stroke="#1E293B" stroke-width="0.18"/><text x="39.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">M100</text><rect x="44.0" y="5.2" width="8.2" height="3.8" fill="#F67FC5" stroke="#1E293B" stroke-width="0.18"/><text x="48.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">M50</text><rect x="53.0" y="5.2" width="8.2" height="3.8" fill="#FFF200" stroke="#1E293B" stroke-width="0.18"/><text x="57.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">Y100</text><rect x="62.0" y="5.2" width="8.2" height="3.8" fill="#FFF87F" stroke="#1E293B" stroke-width="0.18"/><text x="66.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">Y50</text><rect x="71.0" y="5.2" width="8.2" height="3.8" fill="#111827" stroke="#1E293B" stroke-width="0.18"/><text x="75.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">K100</text><rect x="80.0" y="5.2" width="8.2" height="3.8" fill="#6B7280" stroke="#1E293B" stroke-width="0.18"/><text x="84.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">K50</text><rect x="89.0" y="5.2" width="8.2" height="3.8" fill="#4A1525" stroke="#1E293B" stroke-width="0.18"/><text x="93.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">SPOT-1</text><rect x="98.0" y="5.2" width="8.2" height="3.8" fill="#9A3412" stroke="#1E293B" stroke-width="0.18"/><text x="102.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">SPOT-2</text><rect x="107.0" y="5.2" width="8.2" height="3.8" fill="#D4AF37" stroke="#1E293B" stroke-width="0.18"/><text x="111.1" y="11.0" text-anchor="middle" font-family="monospace" font-size="1.55px" fill="#334155">FOIL-AU</text>
+    <text x="267" y="7.8" text-anchor="end" font-family="monospace" font-weight="bold" font-size="2.1px" fill="#0F172A">PREPRESS PROOF • TRIM: 250x90mm • BLEED: 254x94mm (+2mm) • 300 DPI CMYK+GOLD</text>
+    <text x="267" y="11.0" text-anchor="end" font-family="monospace" font-size="1.8px" fill="#475569">SKU: MAM_TOM_THUONG_HANG | GS1 EAN-13: 8 938509 123017 | QA: 9/9 GATES PASSED</text>
+  </g>
+  <svg id="brand-mam_tom_thuong_hang-bottle_1000ml_254x94" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 254 94" x="15" y="15" width="254" height="94">
+  <defs>
+    <linearGradient id="gold-mam_tom_thuong_hang-bottle_1000ml_254x94" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9A6F1A"/>
+      <stop offset="25%" stop-color="#D4AF37"/>
+      <stop offset="50%" stop-color="#FDE047"/>
+      <stop offset="75%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A6F1A"/>
+    </linearGradient>
+    <style>
+      #brand-mam_tom_thuong_hang-bottle_1000ml_254x94 .bg-fill { fill: #FAF6EE; }
+      #brand-mam_tom_thuong_hang-bottle_1000ml_254x94 .col-header { font-family: 'Georgia', 'Times New Roman', serif; font-weight: bold; font-size: 2.95px; fill: #4A1525; letter-spacing: 0.25px; }
+      #brand-mam_tom_thuong_hang-bottle_1000ml_254x94 .sub-header { font-family: sans-serif; font-weight: bold; font-size: 2.1px; fill: #4A1525; }
+      #brand-mam_tom_thuong_hang-bottle_1000ml_254x94 .body-txt { font-family: sans-serif; font-size: 1.98px; fill: #1C1917; }
+      #brand-mam_tom_thuong_hang-bottle_1000ml_254x94 .brand-loc { font-family: 'Georgia', serif; font-style: italic; font-weight: bold; font-size: 2.15px; fill: #9A3412; letter-spacing: 0.25px; }
+      #brand-mam_tom_thuong_hang-bottle_1000ml_254x94 .brand-main { font-family: 'Georgia', 'Times New Roman', serif; font-weight: bold; font-size: 5.9px; fill: #4A1525; letter-spacing: 0.9px; }
+      #brand-mam_tom_thuong_hang-bottle_1000ml_254x94 .prod-title { font-family: 'Georgia', 'Times New Roman', serif; font-weight: bold; font-size: 6.2px; fill: #3B0764; letter-spacing: 0.25px; }
+      #brand-mam_tom_thuong_hang-bottle_1000ml_254x94 .prod-sub { font-family: sans-serif; font-weight: bold; font-size: 2.22px; fill: #7A1C32; letter-spacing: 0.3px; }
+      #brand-mam_tom_thuong_hang-bottle_1000ml_254x94 .badge-txt { font-family: sans-serif; font-weight: bold; font-size: 2.25px; fill: #FEF3C7; letter-spacing: 0.22px; }
+    </style>
+  </defs>
+  <g id="comp-structural-shell">
+    <rect id="bg-bleed" x="0" y="0" width="254" height="94" class="bg-fill"/>
+    <rect id="top-band" x="0" y="0" width="254" height="2.8" fill="#4A1525"/>
+    <rect id="bottom-band" x="0" y="91.2" width="254" height="2.8" fill="#9A3412"/>
+    <rect id="border-outer" x="3.8" y="3.8" width="246.4" height="86.4" fill="none" stroke="url(#gold-mam_tom_thuong_hang-bottle_1000ml_254x94)" stroke-width="0.6"/>
+    <rect id="border-inner" x="5.0" y="5.0" width="244" height="84" fill="none" stroke="#D4AF37" stroke-width="0.25"/>
+    <line x1="68" y1="6.5" x2="68" y2="87.5" stroke="url(#gold-mam_tom_thuong_hang-bottle_1000ml_254x94)" stroke-width="0.38" stroke-dasharray="1.4, 0.7"/><line x1="186" y1="6.5" x2="186" y2="87.5" stroke="url(#gold-mam_tom_thuong_hang-bottle_1000ml_254x94)" stroke-width="0.38" stroke-dasharray="1.4, 0.7"/>
+  </g>
+
+  <svg id="slot-left-tech" data-component="LeftTechSpecs" x="10.5" y="10.0" width="54" height="30.5" viewBox="0 0 54 30.5" overflow="hidden">
+    <text x="0" y="2.8" class="col-header">THÀNH PHẦN &amp; CHỈ TIÊU</text>
+    <line x1="0" y1="4.2" x2="53" y2="4.2" stroke="#9A3412" stroke-width="0.35"/>
+    <text x="0" y="8.0" class="sub-header">1. THÀNH PHẦN TỰ NHIÊN (100%):</text>
+    <text id="tech-ingredients-1" x="0" y="11.0" class="body-txt">• Con moi (ruốc biển) tươi sống đánh bắt</text>
+    <text x="0" y="13.7" class="body-txt">  vùng biển Nghi Sơn - Thanh Hóa: 82%</text>
+    <text id="tech-ingredients-2" x="0" y="16.5" class="body-txt">• Muối biển tinh khiết lưu kho 12 tháng: 18%</text>
+    <text x="0" y="21.0" class="sub-header">2. CHỈ TIÊU CHẤT LƯỢNG CHỦ YẾU:</text>
+    <text id="tech-nitrogen" x="0" y="24.0" class="body-txt">• Hàm lượng Nitơ toàn phần: ≥ 22 g/kg</text>
+    <text id="tech-amino" x="0" y="26.8" class="body-txt">• Nitơ axit amin / Nitơ tổng: ≥ 45%</text>
+    <text x="0" y="29.5" class="body-txt">• Màu sắc: Tím sim tự nhiên, mịn sánh, thơm dịu.</text>
+  </svg>
+  <svg id="slot-left-nutri" data-component="NutritionTable" x="10.5" y="41.2" width="54" height="20" viewBox="0 0 54 20" overflow="hidden">
+    <g id="nutrition-table">
+      <rect x="0.15" y="0.15" width="53.5" height="19.5" rx="0.6" fill="#F3ECE0" stroke="#9A3412" stroke-width="0.3"/>
+      <rect x="0.15" y="0.15" width="53.5" height="4.4" rx="0.6" fill="#4A1525"/>
+      <text x="2.0" y="3.1" font-family="sans-serif" font-weight="bold" font-size="1.95px" fill="#FEF3C7">GIÁ TRỊ DINH DƯỠNG (Trong 100g):</text>
+      <text x="2.0" y="7.5" class="body-txt">Năng lượng (Energy):</text>
+      <text id="nutri-kcal" x="51.7" y="7.5" text-anchor="end" class="body-txt" font-weight="bold">78 kcal</text>
+      <line x1="1.5" y1="8.5" x2="52.3" y2="8.5" stroke="#C7B299" stroke-width="0.18"/>
+      <text x="2.0" y="10.9" class="body-txt">Chất đạm (Protein):</text>
+      <text id="nutri-protein" x="51.7" y="10.9" text-anchor="end" class="body-txt" font-weight="bold">14.5 g</text>
+      <line x1="1.5" y1="11.9" x2="52.3" y2="11.9" stroke="#C7B299" stroke-width="0.18"/>
+      <text x="2.0" y="14.3" class="body-txt">Carbohydrate / Chất béo (Fat):</text>
+      <text x="51.7" y="14.3" text-anchor="end" class="body-txt">1.8 g / 1.2 g</text>
+      <line x1="1.5" y1="15.3" x2="52.3" y2="15.3" stroke="#C7B299" stroke-width="0.18"/>
+      <text x="2.0" y="17.8" class="body-txt">Natri (Sodium):</text>
+      <text id="nutri-sodium" x="51.7" y="17.8" text-anchor="end" class="body-txt" font-weight="bold">6800 mg</text>
+    </g>
+  </svg>
+  <svg id="slot-left-warn" data-component="AllergenWarning" x="10.5" y="62.5" width="54" height="15" viewBox="0 0 54 15" overflow="hidden">
+    <text x="0" y="2.8" class="sub-header">THÔNG TIN CẢNH BÁO &amp; CAM KẾT:</text>
+    <text x="0" y="6.0" class="body-txt">• 3 Không: Không chất bảo quản, không phẩm</text>
+    <text x="0" y="8.8" class="body-txt">  màu tổng hợp, không hương liệu nhân tạo.</text>
+    <text id="allergen-warn" x="0" y="11.8" class="body-txt" font-weight="bold">• Cảnh báo dị ứng: Chứa ruốc biển (giáp xác).</text>
+  </svg>
+  <svg id="slot-center-header" data-component="BrandHeader" data-variant="classic_heritage" x="70.0" y="8.8" width="114" height="26.2" viewBox="0 0 114 26.2" overflow="hidden">
+    <text id="brand-origin" x="57" y="3.8" text-anchor="middle" class="brand-loc">TINH HOA LÀNG NGHỀ CỔ TRUYỀN XỨ THANH (TỪ 1985)</text>
+    <text id="brand-name" x="57" y="10.6" text-anchor="middle" class="brand-main">AN HẠNH BA LÀNG</text>
+    <path d="M23,12.8 L53,12.8 M61,12.8 L91,12.8" fill="none" stroke="url(#gold-mam_tom_thuong_hang-bottle_1000ml_254x94)" stroke-width="0.45"/>
+    <polygon points="57,11.6 59.2,12.8 57,14.0 54.8,12.8" fill="url(#gold-mam_tom_thuong_hang-bottle_1000ml_254x94)"/>
+    <text id="product-title" x="57" y="20.2" text-anchor="middle" class="prod-title">MẮM TÔM BẮC THƯỢNG HẠNG</text>
+    <text id="product-subtitle" x="57" y="24.6" text-anchor="middle" class="prod-sub">Ủ CHUM SÀNH PHƠI NẮNG TỰ NHIÊN • HƯƠNG VỊ NGUYÊN BẢN</text>
+  </svg>
+  <svg id="slot-center-art" data-component="MedallionArt" data-variant="woodcut_boats" x="112.0" y="35.5" width="30" height="29.5" viewBox="-15 -14.75 30 29.5" overflow="hidden">
+    <g id="illustration-slot">
+      <defs><clipPath id="clip-boats-mam_tom_thuong_hang"><circle cx="0" cy="0" r="11.8"/></clipPath></defs>
+      <circle cx="0" cy="0" r="14.1" fill="#4A1525" stroke="url(#gold-mam_tom_thuong_hang-bottle_1000ml_254x94)" stroke-width="0.55"/>
+      <circle cx="0" cy="0" r="13.35" fill="none" stroke="#FAF6EE" stroke-width="0.22"/>
+      <path d="M12.35,0.00 L13.15,0.00 M12.24,1.61 L13.04,1.72 M11.93,3.20 L12.70,3.40 M11.41,4.73 L12.15,5.03 M10.70,6.17 L11.39,6.57 M9.80,7.52 L10.43,8.01 M8.73,8.73 L9.30,9.30 M7.52,9.80 L8.01,10.43 M6.18,10.70 L6.58,11.39 M4.73,11.41 L5.03,12.15 M3.20,11.93 L3.40,12.70 M1.61,12.24 L1.72,13.04 M0.00,12.35 L0.00,13.15 M-1.61,12.24 L-1.72,13.04 M-3.20,11.93 L-3.40,12.70 M-4.73,11.41 L-5.03,12.15 M-6.17,10.70 L-6.57,11.39 M-7.52,9.80 L-8.01,10.43 M-8.73,8.73 L-9.30,9.30 M-9.80,7.52 L-10.43,8.01 M-10.70,6.17 L-11.39,6.57 M-11.41,4.73 L-12.15,5.03 M-11.93,3.20 L-12.70,3.40 M-12.24,1.61 L-13.04,1.72 M-12.35,0.00 L-13.15,0.00 M-12.24,-1.61 L-13.04,-1.72 M-11.93,-3.20 L-12.70,-3.40 M-11.41,-4.73 L-12.15,-5.03 M-10.70,-6.17 L-11.39,-6.57 M-9.80,-7.52 L-10.43,-8.01 M-8.73,-8.73 L-9.30,-9.30 M-7.52,-9.80 L-8.01,-10.43 M-6.18,-10.70 L-6.58,-11.39 M-4.73,-11.41 L-5.03,-12.15 M-3.20,-11.93 L-3.40,-12.70 M-1.61,-12.24 L-1.72,-13.04 M-0.00,-12.35 L-0.00,-13.15 M1.61,-12.24 L1.72,-13.04 M3.20,-11.93 L3.40,-12.70 M4.73,-11.41 L5.03,-12.15 M6.18,-10.70 L6.58,-11.39 M7.52,-9.80 L8.01,-10.43 M8.73,-8.73 L9.30,-9.30 M9.80,-7.52 L10.43,-8.01 M10.70,-6.18 L11.39,-6.58 M11.41,-4.73 L12.15,-5.03 M11.93,-3.20 L12.70,-3.40 M12.24,-1.61 L13.04,-1.72" stroke="#D4AF37" stroke-width="0.32"/>
+      <circle cx="0" cy="0" r="12.2" fill="#FAF6EE" stroke="#9A3412" stroke-width="0.45"/>
+      <g clip-path="url(#clip-boats-mam_tom_thuong_hang)">
+        <rect x="-13" y="-13" width="26" height="26" fill="#FDF8EC"/>
+        <path d="M-4.94,-0.16 L-11.15,-1.77 L-4.83,-0.71 Z M-4.67,-1.18 L-10.41,-4.04 L-4.45,-1.69 Z M-4.20,-2.11 L-9.22,-6.10 L-3.87,-2.56 Z M-3.55,-2.92 L-7.63,-7.87 L-3.13,-3.30 Z M-2.74,-3.58 L-5.70,-9.27 L-2.25,-3.86 Z M-1.81,-4.06 L-3.52,-10.24 L-1.28,-4.23 Z M-0.80,-4.34 L-1.19,-10.74 L-0.24,-4.39 Z M0.24,-4.39 L1.19,-10.74 L0.80,-4.34 Z M1.28,-4.23 L3.52,-10.24 L1.81,-4.06 Z M2.25,-3.86 L5.70,-9.27 L2.74,-3.58 Z M3.13,-3.30 L7.63,-7.87 L3.55,-2.92 Z M3.87,-2.56 L9.22,-6.10 L4.20,-2.11 Z M4.45,-1.69 L10.41,-4.04 L4.67,-1.18 Z M4.83,-0.71 L11.15,-1.77 L4.94,-0.16 Z M4.99,0.32 L11.40,0.60 L4.99,0.88 Z" fill="#EAB308" opacity="0.55"/>
+        <circle cx="0" cy="0.8" r="4.7" fill="#D97706" stroke="#4A1525" stroke-width="0.35"/>
+        <circle cx="0" cy="0.8" r="3.9" fill="#F59E0B"/>
+        <line x1="-12" y1="0.8" x2="12" y2="0.8" stroke="#4A1525" stroke-width="0.35"/>
+        <g transform="translate(-4.6, 1.4)">
+          <path d="M -1.8,-0.6 C -2.4,-3.2 -2.2,-5.8 -0.8,-7.6 L 2.2,-5.4 C 2.6,-3.4 2.5,-1.8 2.1,-0.6 Z" fill="#D4AF37" stroke="#4A1525" stroke-width="0.32"/>
+          <path d="M -1.9,-1.8 L 2.3,-1.6 M -2.1,-3.1 L 2.4,-2.8 M -2.0,-4.4 L 2.3,-4.0" stroke="#4A1525" stroke-width="0.22"/>
+          <line x1="-0.5" y1="-7.8" x2="-0.5" y2="0.2" stroke="#4A1525" stroke-width="0.38"/>
+          <path d="M -4.8,-0.3 L 3.4,-0.3 L 2.4,1.3 L -3.8,1.3 Z" fill="#9A3412" stroke="#4A1525" stroke-width="0.34"/>
+        </g>
+        <path d="M 0.5,5.0 C 3.5,3.4 8.2,3.0 12.2,3.6 L 12.2,8.5 L 0.5,8.5 Z" fill="#D4AF37" stroke="#4A1525" stroke-width="0.32"/>
+        <g transform="translate(7.4, 2.2)">
+          <path d="M -1.5,0.2 C -2.4,1.0 -2.5,2.8 -1.7,4.2 L 1.7,4.2 C 2.5,2.8 2.4,1.0 1.5,0.2 Z" fill="#9A3412" stroke="#4A1525" stroke-width="0.34"/>
+          <rect x="-1.6" y="-0.45" width="3.2" height="0.65" rx="0.25" fill="#D4AF37" stroke="#4A1525" stroke-width="0.28"/>
+        </g>
+        <path d="M -12.5,5.4 Q -9.5,3.2 -6.5,5.4 T -0.5,5.4 T 5.5,5.4 T 12.5,5.4 L 12.5,12.5 L -12.5,12.5 Z" fill="#9A3412" stroke="#4A1525" stroke-width="0.34"/>
+        <path d="M -12.5,7.3 Q -8.8,4.8 -5.2,7.3 T 2.2,7.3 T 9.6,7.3 L 12.5,12.5 L -12.5,12.5 Z" fill="#D4AF37" stroke="#4A1525" stroke-width="0.34"/>
+        <path d="M -12.5,9.0 Q -8.2,6.3 -4.0,9.0 T 4.2,9.0 T 12.5,9.0 L 12.5,12.8 L -12.5,12.8 Z" fill="#4A1525" stroke="#D4AF37" stroke-width="0.32"/>
+      </g>
+      <circle cx="0" cy="0" r="11.8" fill="none" stroke="url(#gold-mam_tom_thuong_hang-bottle_1000ml_254x94)" stroke-width="0.45"/>
+    </g>
+  </svg>
+  <svg id="slot-center-badge" data-component="ProteinBadge" x="77.0" y="65.8" width="100" height="13.5" viewBox="0 0 100 13.5" overflow="hidden">
+    <g id="protein-badge" transform="translate(12, 0.4)">
+      <rect width="76" height="6.4" rx="3.2" fill="#4A1525" stroke="url(#gold-mam_tom_thuong_hang-bottle_1000ml_254x94)" stroke-width="0.45"/>
+      <circle id="badge-dot-left" cx="3.8" cy="3.2" r="0.95" fill="#D4AF37"/>
+      <circle id="badge-dot-right" cx="72.2" cy="3.2" r="0.95" fill="#D4AF37"/>
+      <text id="badge-text" x="38" y="4.05" text-anchor="middle" class="badge-txt" textLength="58.5" lengthAdjust="spacingAndGlyphs">ĐỘ ĐẠM ≥ 22 gN/kg • ĐÁNH BÔNG DẬY MÙI</text>
+    </g>
+    <text id="volume-text" x="50" y="11.8" text-anchor="middle" font-family="'Georgia', serif" font-weight="bold" font-size="3.1px" fill="#4A1525">THỂ TÍCH THỰC: 1 LÍT (KHỐI LƯỢNG TỊNH: 1.15 KG)</text>
+  </svg>
+  <svg id="slot-right-guide" data-component="RightLegalGuide" x="189.5" y="10.0" width="54" height="51.5" viewBox="0 0 54 51.5" overflow="hidden">
+    <text x="0" y="2.8" class="col-header">HƯỚNG DẪN &amp; XUẤT XỨ</text>
+    <line x1="0" y1="4.2" x2="53" y2="4.2" stroke="#9A3412" stroke-width="0.35"/>
+    <text x="0" y="8.0" class="sub-header">BÍ QUYẾT PHA MẮM TÔM NGON:</text>
+    <text x="0" y="11.0" class="body-txt">• Cho 2 thìa mắm tôm ra bát, thêm 1 thìa đường,</text>
+    <text x="0" y="13.7" class="body-txt">  vắt nửa quả chanh/quất, thêm ớt tươi băm nhỏ</text>
+    <text x="0" y="16.4" class="body-txt">  và 1 thìa dầu ăn nóng (hoặc chút rượu trắng).</text>
+    <text x="0" y="19.1" class="body-txt">• Khuấy đều tay cho đến khi mắm bông tơi bọt.</text>
+    <text x="0" y="23.6" class="sub-header">BẢO QUẢN &amp; THỜI HẠN SỬ DỤNG:</text>
+    <text x="0" y="26.5" class="body-txt">• Bảo quản nơi khô mát, tránh ánh nắng trực tiếp.</text>
+    <text id="mfg-date" x="0" y="29.3" class="body-txt" font-weight="bold">• NSX: 01/11/2026  —  HSD: 01/11/2028 (24 tháng)</text>
+    <text id="lot-code" x="0" y="32.1" class="body-txt">• Số lô SX: MT-AH2026-11  |  Số TCB: 08/ANHANH/2026</text>
+    <text x="0" y="36.6" class="sub-header">ĐƠN VỊ SẢN XUẤT &amp; ĐÓNG CHAI:</text>
+    <text id="producer-name" x="0" y="39.5" class="body-txt" font-weight="bold">HỘ KINH DOANH MẮM TRUYỀN THỐNG AN HẠNH</text>
+    <text id="producer-addr" x="0" y="42.3" class="body-txt">Đ/c: Khu phố 3, P. Hải Thanh (Làng nghề Ba Làng),</text>
+    <text x="0" y="45.0" class="body-txt">Thị xã Nghi Sơn, Tỉnh Thanh Hóa, Việt Nam.</text>
+    <text id="producer-phone" x="0" y="47.8" class="body-txt" font-weight="bold">Hotline: 0912.345.678  •  Xuất xứ: Việt Nam</text>
+  </svg>
+  <svg id="slot-right-barcode" data-component="BarcodeQRBox" x="189.5" y="62.5" width="54" height="15.5" viewBox="0 0 54 15.5" overflow="hidden">
+    <g id="barcode-group" transform="translate(0, 0.2)">
+      <rect x="0.2" y="0.2" width="12.2" height="12.2" rx="0.5" fill="#FFFFFF" stroke="#4A1525" stroke-width="0.32"/>
+      <path id="qr-vector-paths" d="M1.1,1.1 h3.0 v3.0 h-3.0 Z M1.6,1.6 v2.0 h2.0 v-2.0 Z M2.1,2.1 h1.0 v1.0 h-1.0 Z M8.1,1.1 h3.0 v3.0 h-3.0 Z M8.6,1.6 v2.0 h2.0 v-2.0 Z M9.1,2.1 h1.0 v1.0 h-1.0 Z M1.1,8.1 h3.0 v3.0 h-3.0 Z M1.6,8.6 v2.0 h2.0 v-2.0 Z M2.1,9.1 h1.0 v1.0 h-1.0 Z M4.9,1.3 h0.65 v0.65 h-0.65 Z M6.2,1.3 h0.65 v1.3 h-0.65 Z M4.9,2.6 h1.3 v0.65 h-1.3 Z M4.9,3.9 h1.95 v0.65 h-1.95 Z M4.2,4.9 h1.3 v1.3 h-1.3 Z M6.2,4.9 h1.3 v0.65 h-1.3 Z M8.1,4.9 h1.3 v1.3 h-1.3 Z M10.1,4.9 h1.0 v1.95 h-1.0 Z M1.3,4.9 h1.95 v0.65 h-1.95 Z M1.3,6.2 h1.3 v1.1 h-1.3 Z M3.3,6.2 h1.3 v0.65 h-1.3 Z M5.3,6.6 h1.95 v1.3 h-1.95 Z M7.9,6.9 h1.3 v1.3 h-1.3 Z M4.9,8.5 h1.3 v1.3 h-1.3 Z M6.9,9.2 h1.95 v0.65 h-1.95 Z M9.5,8.5 h1.6 v1.6 h-1.6 Z M4.9,10.3 h2.6 v0.75 h-2.6 Z M8.3,10.3 h1.3 v0.75 h-1.3 Z" fill="#4A1525" fill-rule="evenodd"/>
+      <text x="6.3" y="14.1" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="1.45px" fill="#4A1525">TRUY XUẤT QR</text>
+      <g transform="translate(15.0, 0.2)">
+        <rect x="0" y="0" width="37.5" height="12.4" rx="0.5" fill="#FFFFFF" stroke="#C7B299" stroke-width="0.28"/>
+        <g id="ean13-vector-bars" fill="#111827">
+          <rect x="3.200" y="0.80" width="0.330" height="9.10" data-bit-start="0" data-bit-len="1"/><rect x="3.860" y="0.80" width="0.330" height="9.10" data-bit-start="2" data-bit-len="1"/><rect x="5.180" y="0.80" width="0.330" height="7.90" data-bit-start="6" data-bit-len="1"/><rect x="5.840" y="0.80" width="0.660" height="7.90" data-bit-start="8" data-bit-len="2"/><rect x="6.830" y="0.80" width="0.330" height="7.90" data-bit-start="11" data-bit-len="1"/><rect x="8.480" y="0.80" width="0.330" height="7.90" data-bit-start="16" data-bit-len="1"/><rect x="9.140" y="0.80" width="0.660" height="7.90" data-bit-start="18" data-bit-len="2"/><rect x="10.130" y="0.80" width="0.990" height="7.90" data-bit-start="21" data-bit-len="3"/><rect x="11.450" y="0.80" width="0.990" height="7.90" data-bit-start="25" data-bit-len="3"/><rect x="13.100" y="0.80" width="0.330" height="7.90" data-bit-start="30" data-bit-len="1"/><rect x="13.760" y="0.80" width="0.330" height="7.90" data-bit-start="32" data-bit-len="1"/><rect x="14.750" y="0.80" width="0.990" height="7.90" data-bit-start="35" data-bit-len="3"/><rect x="16.730" y="0.80" width="0.330" height="7.90" data-bit-start="41" data-bit-len="1"/><rect x="17.390" y="0.80" width="0.660" height="7.90" data-bit-start="43" data-bit-len="2"/><rect x="18.380" y="0.80" width="0.330" height="9.10" data-bit-start="46" data-bit-len="1"/><rect x="19.040" y="0.80" width="0.330" height="9.10" data-bit-start="48" data-bit-len="1"/><rect x="19.700" y="0.80" width="0.660" height="7.90" data-bit-start="50" data-bit-len="2"/><rect x="21.020" y="0.80" width="0.660" height="7.90" data-bit-start="54" data-bit-len="2"/><rect x="22.010" y="0.80" width="0.660" height="7.90" data-bit-start="57" data-bit-len="2"/><rect x="23.000" y="0.80" width="0.660" height="7.90" data-bit-start="60" data-bit-len="2"/><rect x="24.320" y="0.80" width="0.330" height="7.90" data-bit-start="64" data-bit-len="1"/><rect x="25.970" y="0.80" width="0.330" height="7.90" data-bit-start="69" data-bit-len="1"/><rect x="26.630" y="0.80" width="0.990" height="7.90" data-bit-start="71" data-bit-len="3"/><rect x="28.280" y="0.80" width="0.330" height="7.90" data-bit-start="76" data-bit-len="1"/><rect x="28.940" y="0.80" width="0.660" height="7.90" data-bit-start="78" data-bit-len="2"/><rect x="30.260" y="0.80" width="0.660" height="7.90" data-bit-start="82" data-bit-len="2"/><rect x="31.250" y="0.80" width="0.330" height="7.90" data-bit-start="85" data-bit-len="1"/><rect x="32.570" y="0.80" width="0.330" height="7.90" data-bit-start="89" data-bit-len="1"/><rect x="33.560" y="0.80" width="0.330" height="9.10" data-bit-start="92" data-bit-len="1"/><rect x="34.220" y="0.80" width="0.330" height="9.10" data-bit-start="94" data-bit-len="1"/>
+        </g>
+        <text id="barcode-number" x="18.75" y="11.5" text-anchor="middle" font-family="monospace" font-weight="bold" font-size="2.15px" fill="#000000">8 938509 123017</text>
+      </g>
+    </g>
+  </svg>
+  <svg id="slot-footer-slogan" data-component="FooterSlogan" x="45.0" y="83.7" width="164" height="4" viewBox="0 0 164 4" overflow="hidden">
+    <rect x="0.2" y="0.15" width="163.6" height="3.7" rx="1.85" fill="#4A1525" stroke="url(#gold-mam_tom_thuong_hang-bottle_1000ml_254x94)" stroke-width="0.3"/>
+    <text id="footer-slogan" x="82" y="2.65" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="1.95px" fill="#FEF3C7" letter-spacing="0.45px">AN HẠNH BA LÀNG — GIỮ TRỌN HỒN QUÊ TRONG TỪNG GIỌT MẮM XỨ THANH</text>
+  </svg>
+</svg>
+  <g id="prepress-crop-marks" stroke="#000000" stroke-width="0.25" fill="none">
+    <line x1="17" y1="6.5" x2="17" y2="13.5"/>
+    <line x1="6.5" y1="17" x2="13.5" y2="17"/>
+    <line x1="267" y1="6.5" x2="267" y2="13.5"/>
+    <line x1="270.5" y1="17" x2="277.5" y2="17"/>
+    <line x1="17" y1="110.5" x2="17" y2="117.5"/>
+    <line x1="6.5" y1="107" x2="13.5" y2="107"/>
+    <line x1="267" y1="110.5" x2="267" y2="117.5"/>
+    <line x1="270.5" y1="107" x2="277.5" y2="107"/>
+    <rect id="trim-box-guide" x="17" y="17" width="250" height="90" stroke="#06B6D4" stroke-width="0.2" stroke-dasharray="1.8, 1.2"/>
+  </g>
+  <g id="prepress-registration-marks">
+    
+      <g transform="translate(142.0,8.5)" stroke="#000000" stroke-width="0.2" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#000000" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+    
+      <g transform="translate(142.0,115.5)" stroke="#000000" stroke-width="0.2" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#000000" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+    
+      <g transform="translate(8.5,62.0)" stroke="#000000" stroke-width="0.2" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#000000" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+    
+      <g transform="translate(275.5,62.0)" stroke="#000000" stroke-width="0.2" fill="none">
+        <circle cx="0" cy="0" r="2.8"/>
+        <circle cx="0" cy="0" r="1.54" fill="#000000" stroke="none"/>
+        <line x1="-4.3" y1="0" x2="4.3" y2="0"/>
+        <line x1="0" y1="-4.3" x2="0" y2="4.3"/>
+        <line x1="-1.54" y1="0" x2="1.54" y2="0" stroke="#FFFFFF" stroke-width="0.22"/>
+        <line x1="0" y1="-1.54" x2="0" y2="1.54" stroke="#FFFFFF" stroke-width="0.22"/>
+      </g>
+  </g>
+  <g id="prepress-dimensions" font-family="monospace" font-weight="bold" font-size="1.95px" fill="#0F172A">
+    <line x1="17" y1="119.5" x2="105" y2="119.5" stroke="#0F172A" stroke-width="0.22"/>
+    <line x1="179" y1="119.5" x2="267" y2="119.5" stroke="#0F172A" stroke-width="0.22"/>
+    <text x="142" y="120.2" text-anchor="middle">◄─── KHỔ THÀNH PHẨM (TRIM WIDTH): 250.0 mm (GỒM BLEED: 254.0 mm) ───►</text>
+  </g>
+</svg>

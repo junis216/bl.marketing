@@ -1,5 +1,5 @@
 {
-  "latest_version": "v6.0.0",
+  "latest_version": "v7.0.0",
   "releases": [
     {
       "version": "v5.0.0",
@@ -16,6 +16,38 @@
       "qa_summary": "9/9 combinations (9/9 Gates = 100%)",
       "notes": "Added Spot Foil Gold (100% K), Spot UV Varnish, Overprint & Vector PDF/X + Gate 9 QA",
       "manifest_path": "releases/v6.0.0/manifest.json"
+    },
+    {
+      "version": "v6.1.0",
+      "created_at": "2026-11-17T14:01:19Z",
+      "total_files": 29,
+      "qa_summary": "9/9 combinations (9/9 Gates = 100%)",
+      "notes": "Parametric Separation Alignment, Gate 9 Coordinate Audit & 9/9 QA Badge Sync",
+      "manifest_path": "releases/v6.1.0/manifest.json"
+    },
+    {
+      "version": "v6.2.0",
+      "created_at": "2026-11-17T14:14:23Z",
+      "total_files": 29,
+      "qa_summary": "9/9 combinations (9/9 Gates = 100%)",
+      "notes": "Step 1: Real ISO/IEC 18004 Dynamic Vector QR Code per SKU",
+      "manifest_path": "releases/v6.2.0/manifest.json"
+    },
+    {
+      "version": "v6.3.0",
+      "created_at": "2026-11-17T14:17:05Z",
+      "total_files": 29,
+      "qa_summary": "9/9 combinations (9/9 Gates = 100%)",
+      "notes": "Step 2: Rich Medallion & True Bezier Circle Vector PDF/X",
+      "manifest_path": "releases/v6.3.0/manifest.json"
+    },
+    {
+      "version": "v7.0.0",
+      "created_at": "2026-11-17T15:09:33Z",
+      "total_files": 29,
+      "qa_summary": "9/9 combinations (9/9 Gates = 100%)",
+      "notes": "Interactive Local-First Web Studio & Python SDK",
+      "manifest_path": "releases/v7.0.0/manifest.json"
     }
   ]
 }

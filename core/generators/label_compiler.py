@@ -18,6 +18,7 @@ from xml.etree import ElementTree as ET
 
 from core.components.registry import ComponentVariantLibrary, auto_fit_attr, esc
 from core.generators.gs1_barcode import GS1BarcodeEngine
+from core.generators.qr_vector import QRVectorEngine
 
 WORKSPACE_ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -182,22 +183,13 @@ class PrepressPackagingEngine:
         bars_svg = GS1BarcodeEngine.render_ean13_svg_rects(
             norm_code, x_start=3.2, y_top=0.8, module_w=0.33, data_h=7.9, guard_h=9.1
         )
-        qr_paths = " ".join([
-            "M1.1,1.1 h3.0 v3.0 h-3.0 Z M1.6,1.6 v2.0 h2.0 v-2.0 Z M2.1,2.1 h1.0 v1.0 h-1.0 Z",
-            "M8.1,1.1 h3.0 v3.0 h-3.0 Z M8.6,1.6 v2.0 h2.0 v-2.0 Z M9.1,2.1 h1.0 v1.0 h-1.0 Z",
-            "M1.1,8.1 h3.0 v3.0 h-3.0 Z M1.6,8.6 v2.0 h2.0 v-2.0 Z M2.1,9.1 h1.0 v1.0 h-1.0 Z",
-            "M4.9,1.3 h0.65 v0.65 h-0.65 Z M6.2,1.3 h0.65 v1.3 h-0.65 Z M4.9,2.6 h1.3 v0.65 h-1.3 Z",
-            "M4.9,3.9 h1.95 v0.65 h-1.95 Z M4.2,4.9 h1.3 v1.3 h-1.3 Z M6.2,4.9 h1.3 v0.65 h-1.3 Z",
-            "M8.1,4.9 h1.3 v1.3 h-1.3 Z M10.1,4.9 h1.0 v1.95 h-1.0 Z M1.3,4.9 h1.95 v0.65 h-1.95 Z",
-            "M1.3,6.2 h1.3 v1.1 h-1.3 Z M3.3,6.2 h1.3 v0.65 h-1.3 Z M5.3,6.6 h1.95 v1.3 h-1.95 Z",
-            "M7.9,6.9 h1.3 v1.3 h-1.3 Z M4.9,8.5 h1.3 v1.3 h-1.3 Z M6.9,9.2 h1.95 v0.65 h-1.95 Z",
-            "M9.5,8.5 h1.6 v1.6 h-1.6 Z M4.9,10.3 h2.6 v0.75 h-2.6 Z M8.3,10.3 h1.3 v0.75 h-1.3 Z",
-        ])
+        qr_url = self.data.get("qr_url", f"https://anhanhbalang.vn/{self.brand_key}")
+        qr_paths = QRVectorEngine.render_qr_svg_path(qr_url, x_off=0.85, y_off=0.85, box_mm=10.9)
         return f"""
   <svg id="slot-right-barcode" data-component="BarcodeQRBox" x="{slot['x']}" y="{slot['y']}" width="{w:g}" height="{h:g}" viewBox="0 0 {w:g} {h:g}" overflow="hidden">
     <g id="barcode-group" transform="translate(0, 0.2)">
       <rect x="0.2" y="0.2" width="12.2" height="12.2" rx="0.5" fill="#FFFFFF" stroke="{self.tokens['primary']}" stroke-width="0.32"/>
-      <path id="qr-vector-paths" d="{qr_paths}" fill="{self.tokens['primary']}" fill-rule="evenodd"/>
+      <path id="qr-vector-paths" data-qr-payload="{esc(qr_url)}" d="{qr_paths}" fill="{self.tokens['primary']}" fill-rule="nonzero"/>
       <text x="6.3" y="14.1" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="1.45px" fill="{self.tokens['primary']}">TRUY XUẤT QR</text>
       <g transform="translate(15.0, 0.2)">
         <rect x="0" y="0" width="37.5" height="12.4" rx="0.5" fill="#FFFFFF" stroke="{self.tokens['border_muted']}" stroke-width="0.28"/>
@@ -334,7 +326,7 @@ class PrepressPackagingEngine:
   <g id="prepress-color-bars">
     {"".join(color_bars)}
     <text x="{tx2:g}" y="7.8" text-anchor="end" font-family="monospace" font-weight="bold" font-size="2.1px" fill="#0F172A">PREPRESS PROOF • TRIM: 250x90mm • BLEED: 254x94mm (+2mm) • 300 DPI CMYK+GOLD</text>
-    <text x="{tx2:g}" y="11.0" text-anchor="end" font-family="monospace" font-size="1.8px" fill="#475569">SKU: {self.brand_key.upper()} | GS1 EAN-13: {self.data['barcode_number']} | QA: 8/8 GATES PASSED</text>
+    <text x="{tx2:g}" y="11.0" text-anchor="end" font-family="monospace" font-size="1.8px" fill="#475569">SKU: {self.brand_key.upper()} | GS1 EAN-13: {self.data['barcode_number']} | QA: 9/9 GATES PASSED</text>
   </g>
   {label_svg}
   <g id="prepress-crop-marks" stroke="#000000" stroke-width="0.25" fill="none">

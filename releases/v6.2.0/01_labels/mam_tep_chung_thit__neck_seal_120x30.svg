@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="brand-mam_tep_chung_thit-neck_seal_120x30" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 30" width="120mm" height="30mm">
+  <defs>
+    <linearGradient id="gold-mam_tep_chung_thit-neck_seal_120x30" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="25%" stop-color="#D97706"/>
+      <stop offset="50%" stop-color="#FDE047"/>
+      <stop offset="75%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <style>
+      #brand-mam_tep_chung_thit-neck_seal_120x30 .bg-fill { fill: #FFFBEB; }
+      #brand-mam_tep_chung_thit-neck_seal_120x30 .col-header { font-family: 'Georgia', 'Times New Roman', serif; font-weight: bold; font-size: 2.95px; fill: #7F1D1D; letter-spacing: 0.25px; }
+      #brand-mam_tep_chung_thit-neck_seal_120x30 .sub-header { font-family: sans-serif; font-weight: bold; font-size: 2.1px; fill: #7F1D1D; }
+      #brand-mam_tep_chung_thit-neck_seal_120x30 .body-txt { font-family: sans-serif; font-size: 1.98px; fill: #1C1917; }
+      #brand-mam_tep_chung_thit-neck_seal_120x30 .brand-loc { font-family: 'Georgia', serif; font-style: italic; font-weight: bold; font-size: 2.15px; fill: #78350F; letter-spacing: 0.25px; }
+      #brand-mam_tep_chung_thit-neck_seal_120x30 .brand-main { font-family: 'Georgia', 'Times New Roman', serif; font-weight: bold; font-size: 5.9px; fill: #7F1D1D; letter-spacing: 0.9px; }
+      #brand-mam_tep_chung_thit-neck_seal_120x30 .prod-title { font-family: 'Georgia', 'Times New Roman', serif; font-weight: bold; font-size: 6.2px; fill: #7F1D1D; letter-spacing: 0.25px; }
+      #brand-mam_tep_chung_thit-neck_seal_120x30 .prod-sub { font-family: sans-serif; font-weight: bold; font-size: 2.22px; fill: #92400E; letter-spacing: 0.3px; }
+      #brand-mam_tep_chung_thit-neck_seal_120x30 .badge-txt { font-family: sans-serif; font-weight: bold; font-size: 2.25px; fill: #FEF3C7; letter-spacing: 0.22px; }
+    </style>
+  </defs>
+  <g id="comp-structural-shell">
+    <rect id="bg-bleed" x="0" y="0" width="120" height="30" class="bg-fill"/>
+    <rect id="top-band" x="0" y="0" width="120" height="2.8" fill="#7F1D1D"/>
+    <rect id="bottom-band" x="0" y="27.2" width="120" height="2.8" fill="#78350F"/>
+    <rect id="border-outer" x="3.8" y="3.8" width="112.4" height="22.4" fill="none" stroke="url(#gold-mam_tep_chung_thit-neck_seal_120x30)" stroke-width="0.6"/>
+    <rect id="border-inner" x="5.0" y="5.0" width="110" height="20" fill="none" stroke="#D97706" stroke-width="0.25"/>
+    <line x1="36" y1="6.5" x2="36" y2="23.5" stroke="url(#gold-mam_tep_chung_thit-neck_seal_120x30)" stroke-width="0.38" stroke-dasharray="1.4, 0.7"/><line x1="84" y1="6.5" x2="84" y2="23.5" stroke="url(#gold-mam_tep_chung_thit-neck_seal_120x30)" stroke-width="0.38" stroke-dasharray="1.4, 0.7"/>
+  </g>
+
+  <svg id="slot-neck-left" data-component="NeckSealLeft" x="6.0" y="5.5" width="28" height="19" viewBox="0 0 28 19" overflow="hidden">
+    <text x="14" y="6.2" text-anchor="middle" font-family="'Georgia', serif" font-weight="bold" font-size="2.35px" fill="#7F1D1D">TEM NIÊM PHONG</text>
+    <line x1="2" y1="8.2" x2="26" y2="8.2" stroke="#D97706" stroke-width="0.3"/>
+    <text x="14" y="11.8" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="1.95px" fill="#78350F">CHÍNH HÃNG 100%</text>
+    <text x="14" y="15.4" text-anchor="middle" font-family="sans-serif" font-size="1.8px" fill="#1C1917">TỪ NĂM 1985</text>
+  </svg>
+  <svg id="slot-center-art" data-component="MedallionArt" data-variant="royal_monogram_ah" x="50.5" y="5.5" width="19" height="19" viewBox="-15 -14.75 30 29.5" overflow="hidden">
+    <g id="illustration-slot">
+      <polygon points="12.56,5.20 5.20,12.56 -5.20,12.56 -12.56,5.20 -12.56,-5.20 -5.20,-12.56 5.20,-12.56 12.56,-5.20" fill="#7F1D1D" stroke="url(#gold-mam_tep_chung_thit-neck_seal_120x30)" stroke-width="0.6"/>
+      <circle cx="0" cy="0" r="11.5" fill="none" stroke="url(#gold-mam_tep_chung_thit-neck_seal_120x30)" stroke-width="0.35"/>
+      <circle cx="0" cy="0" r="10.4" fill="none" stroke="#FFFBEB" stroke-width="0.2" stroke-dasharray="1.0, 0.6"/>
+      <path d="M 0,-9.6 L 1.6,-7.4 L 0,-6.2 L -1.6,-7.4 Z" fill="url(#gold-mam_tep_chung_thit-neck_seal_120x30)"/>
+      <path d="M -8.5,0 L -7.0,-1.1 L -5.8,0 L -7.0,1.1 Z M 8.5,0 L 7.0,-1.1 L 5.8,0 L 7.0,1.1 Z" fill="url(#gold-mam_tep_chung_thit-neck_seal_120x30)"/>
+      <text x="0" y="2.8" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-weight="bold" font-size="10.5px" fill="url(#gold-mam_tep_chung_thit-neck_seal_120x30)" letter-spacing="-0.4px">AH</text>
+      <line x1="-5.5" y1="5.2" x2="5.5" y2="5.2" stroke="#FDE047" stroke-width="0.3"/>
+      <text x="0" y="7.8" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="1.85px" fill="#FEF3C7" letter-spacing="0.7px">BA LÀNG</text>
+    </g>
+  </svg>
+  <svg id="slot-neck-right" data-component="NeckSealRight" x="86.0" y="5.5" width="28" height="19" viewBox="0 0 28 19" overflow="hidden">
+    <text x="14" y="6.2" text-anchor="middle" font-family="'Georgia', serif" font-weight="bold" font-size="2.35px" fill="#7F1D1D">AN HẠNH BA LÀNG</text>
+    <line x1="2" y1="8.2" x2="26" y2="8.2" stroke="#D97706" stroke-width="0.3"/>
+    <text x="14" y="11.8" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="1.95px" fill="#78350F">ĐẶC SẢN XỨ THANH</text>
+    <text x="14" y="15.4" text-anchor="middle" font-family="sans-serif" font-size="1.8px" fill="#1C1917">0912.345.678</text>
+  </svg>
+</svg>

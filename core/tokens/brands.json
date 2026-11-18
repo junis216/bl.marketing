@@ -50,7 +50,8 @@
       "producer_addr_2": "Thị xã Nghi Sơn, Tỉnh Thanh Hóa, Việt Nam.",
       "producer_phone": "Hotline: 0912.345.678  •  Xuất xứ: Việt Nam",
       "barcode_number": "8 938509 123017",
-      "footer_slogan": "AN HẠNH BA LÀNG — GIỮ TRỌN HỒN QUÊ TRONG TỪNG GIỌT MẮM XỨ THANH"
+      "footer_slogan": "AN HẠNH BA LÀNG — GIỮ TRỌN HỒN QUÊ TRONG TỪNG GIỌT MẮM XỨ THANH",
+      "qr_url": "https://anhanhbalang.vn/mam-tom"
     }
   },
   "nuoc_mam_nhi_cot": {
@@ -104,7 +105,8 @@
       "producer_addr_2": "Thị xã Nghi Sơn, Tỉnh Thanh Hóa, Việt Nam.",
       "producer_phone": "Hotline: 0912.345.678  •  Xuất xứ: Việt Nam",
       "barcode_number": "8 938509 123024",
-      "footer_slogan": "AN HẠNH BA LÀNG — TINH HOA NƯỚC MẮM NHĨ CỐT TRUYỀN THỐNG XỨ THANH"
+      "footer_slogan": "AN HẠNH BA LÀNG — TINH HOA NƯỚC MẮM NHĨ CỐT TRUYỀN THỐNG XỨ THANH",
+      "qr_url": "https://anhanhbalang.vn/nuoc-mam"
     }
   },
   "mam_tep_chung_thit": {
@@ -158,7 +160,8 @@
       "producer_addr_2": "Thị xã Nghi Sơn, Tỉnh Thanh Hóa, Việt Nam.",
       "producer_phone": "Hotline: 0912.345.678  •  Xuất xứ: Việt Nam",
       "barcode_number": "8 938509 123031",
-      "footer_slogan": "AN HẠNH BA LÀNG — ĐẶC SẢN MẮM TÉP CHƯNG THỊT CỔ TRUYỀN XỨ THANH"
+      "footer_slogan": "AN HẠNH BA LÀNG — ĐẶC SẢN MẮM TÉP CHƯNG THỊT CỔ TRUYỀN XỨ THANH",
+      "qr_url": "https://anhanhbalang.vn/mam-tep"
     }
   }
 }

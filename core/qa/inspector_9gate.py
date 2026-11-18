@@ -106,6 +106,37 @@ class Mandatory8GateInspector:
                 if ux1 < kx2 and ux2 > kx1 and uy1 < ky2 and uy2 > ky1:
                     uv_keepout_collisions.append((uid, kid))
 
+        # 3b. Parametric Alignment Check against `engine.layout` (0.1mm tolerance)
+        parametric_aligned = True
+        if engine.layout_key == "bottle_1000ml_254x94":
+            slots = engine.layout["slots"]
+            div_l, div_r = engine.layout["dividers"]
+            s_art = slots["slot-center-art"]
+            s_badge = slots["slot-center-badge"]
+            s_bc = slots["slot-right-barcode"]
+            s_guide = slots["slot-right-guide"]
+            art_cx = s_art["x"] + s_art["w"] / 2.0
+            art_cy = s_art["y"] + s_art["h"] / 2.0
+            badge_y = s_badge["y"] + 0.4
+
+            foil_div_l = next((float(el.attrib["x1"]) for el in foil_root.iter() if el.attrib.get("id") == "foil-divider-left"), None)
+            foil_div_r = next((float(el.attrib["x1"]) for el in foil_root.iter() if el.attrib.get("id") == "foil-divider-right"), None)
+            uv_emblem = next((el for el in uv_root.iter() if el.attrib.get("id") == "uv-zone-center-emblem"), None)
+            uv_badge = next((el for el in uv_root.iter() if el.attrib.get("id") == "uv-zone-protein-badge"), None)
+            bc_ko = next((el for el in uv_root.iter() if el.attrib.get("id") == "barcode-keepout-zone"), None)
+            date_ko = next((el for el in uv_root.iter() if el.attrib.get("id") == "inkjet-date-keepout-zone"), None)
+
+            if foil_div_l is None or abs(foil_div_l - div_l) > 0.1 or foil_div_r is None or abs(foil_div_r - div_r) > 0.1:
+                parametric_aligned = False
+            if uv_emblem is None or abs(float(uv_emblem.attrib["cx"]) - art_cx) > 0.1 or abs(float(uv_emblem.attrib["cy"]) - art_cy) > 0.1:
+                parametric_aligned = False
+            if uv_badge is None or abs(float(uv_badge.attrib["y"]) - badge_y) > 0.1:
+                parametric_aligned = False
+            if bc_ko is None or float(bc_ko.attrib["x"]) > s_bc["x"] + 15.0 or float(bc_ko.attrib["y"]) > s_bc["y"] + 0.4:
+                parametric_aligned = False
+            if date_ko is None or float(date_ko.attrib["y"]) > s_guide["y"] + 27.5:
+                parametric_aligned = False
+
         # 4. Verify Native Vector PDF/X structure & zero unembedded font dependency
         pdf_ok = (
             pdf_bytes.startswith(b"%PDF-1.6")
@@ -122,6 +153,7 @@ class Mandatory8GateInspector:
             and foil_complete
             and len(keepout_boxes) == 2
             and len(uv_keepout_collisions) == 0
+            and parametric_aligned
             and pdf_ok
         )
         return {
@@ -129,6 +161,7 @@ class Mandatory8GateInspector:
             "reg_aligned": reg_aligned,
             "foil_zones_verified": len(required_foil_ids),
             "uv_keepout_collisions": len(uv_keepout_collisions),
+            "parametric_aligned": parametric_aligned,
             "vector_pdf_valid": pdf_ok,
         }
 
@@ -192,6 +225,11 @@ class Mandatory8GateInspector:
 
         # Gate 3: GS1 EAN-13 Binary Scanline Decode & Modulo-10 Checksum
         gs1_res = GS1BarcodeEngine.decode_svg_bars_and_verify(svg_str) if "slot-right-barcode" in slots else {"valid": True, "decoded_ean13": "N/A"}
+        qr_ok = True
+        if "slot-right-barcode" in slots:
+            qr_el = next((el for el in root.iter() if el.attrib.get("id") == "qr-vector-paths"), None)
+            expected_qr = engine.data.get("qr_url", f"https://anhanhbalang.vn/{engine.brand_key}")
+            qr_ok = qr_el is not None and qr_el.attrib.get("data-qr-payload") == expected_qr and len(qr_el.attrib.get("d", "")) > 200
 
         # Gate 4: WCAG AAA Contrast Ratio (>= 7.0:1)
         cr = cls.contrast_ratio(engine.tokens["text_main"], engine.tokens["surface_bg"])
@@ -221,7 +259,7 @@ class Mandatory8GateInspector:
         gates = {
             "Gate 1 (DOM Text Clipping & Auto-Fit)": len(clipping_errors) == 0,
             "Gate 2 (AABB Slot & Sibling Clearance)": len(slot_collisions) == 0 and len(safe_violations) == 0,
-            "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode)": gs1_res["valid"],
+            "Gate 3 (GS1 EAN-13 95-Bit Scanline Decode & Dynamic QR)": gs1_res["valid"] and qr_ok,
             "Gate 4 (WCAG AAA Contrast >= 7.0:1)": contrast_ok,
             "Gate 5 (Parametric Aspect-Ratio Lock)": len(aspect_errors) == 0,
             "Gate 6 (24/24 Semantic ID Completeness)": len(missing_ids) == 0,

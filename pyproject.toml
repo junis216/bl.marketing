@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bl-packaging"
+version = "7.0.0"
+description = "An Hanh Ba Lang — Modular Brand, Prepress Separation, GS1/QR Vector & 9-Gate QA Packaging Framework"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+bl-packaging = "bl_cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["core*"]

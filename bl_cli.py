@@ -453,6 +453,10 @@ def main():
     p_swap.add_argument("--version", default=None, help="Phiên bản đích trong releases/ (mặc định: latest)")
     p_swap.add_argument("--out", default=None, help="Đường dẫn file SVG đầu ra (tùy chọn)")
 
+    p_srv = sub.add_parser("serve", help="Khởi chạy Web Studio tương tác tại http://127.0.0.1:8765/studio/")
+    p_srv.add_argument("--host", default="127.0.0.1")
+    p_srv.add_argument("--port", type=int, default=8765)
+
     args = parser.parse_args()
     if args.command == "status" or not args.command:
         cmd_status(args)
@@ -471,6 +475,9 @@ def main():
         print(f"  [OK] Updated Spot Foil Gold, Spot UV Varnish & Vector PDFs in releases/{ver}/")
     elif args.command == "swap":
         cmd_swap(args)
+    elif args.command == "serve":
+        from studio_server import run_studio_server
+        run_studio_server(host=args.host, port=args.port)
 
 
 if __name__ == "__main__":
