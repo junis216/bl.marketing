@@ -5,6 +5,7 @@
 set -euo pipefail
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+export PATH="/opt/homebrew/bin:/usr/local/bin:$PATH"
 cd "$SCRIPT_DIR"
 
 PORT="${BL_STUDIO_PORT:-8765}"
