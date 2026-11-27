@@ -52,3 +52,4 @@ python3 bl_cli.py swap --sku mam_tom_thuong_hang --layout bottle_1000ml_254x94 -
 # bl.marketing
 # bl.marketing
 # bl.marketing
+# bl.marketing
