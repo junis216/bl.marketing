@@ -31,6 +31,7 @@ sys.path.insert(0, str(WORKSPACE_DIR))
 
 from core.generators.label_compiler import load_json_config, PrepressPackagingEngine
 from core.generators.gs1_barcode import GS1BarcodeEngine
+from core.generators.marketing_assets import MarketingAssetExporter
 from core.generators.prepress_separations import PrepressSeparationExporter
 from core.qa.inspector_9gate import Mandatory9GateInspector
 
@@ -195,8 +196,9 @@ def build_versioned_release(version: str, notes: str = "", include_separations: 
     d_seps = rel_root / "04_spot_separations"
     d_pdf = rel_root / "05_vector_pdf"
     d_qa = rel_root / "06_qa_reports"
+    d_mkt = rel_root / "07_marketing_assets"
 
-    for d in (d_labels, d_prepress, d_dielines, d_seps, d_pdf, d_qa):
+    for d in (d_labels, d_prepress, d_dielines, d_seps, d_pdf, d_qa, d_mkt):
         d.mkdir(parents=True, exist_ok=True)
 
     brands = load_json_config("core/tokens/brands.json")
@@ -239,6 +241,16 @@ def build_versioned_release(version: str, notes: str = "", include_separations: 
                     f_pdf = d_pdf / f"{sku_id}__prepress_vector_284x124mm.pdf"
                     f_pdf.write_bytes(exporter.compile_prepress_vector_pdf())
                     created_files.append(f_pdf)
+
+                mkt = MarketingAssetExporter(eng)
+                for suffix, svg_fn in (
+                    ("ecom_square_1080", mkt.compile_ecom_square_svg),
+                    ("social_story_1080x1920", mkt.compile_social_story_svg),
+                    ("thankyou_card_152x109mm", mkt.compile_thankyou_card_svg),
+                ):
+                    f_m = d_mkt / f"{sku_id}__{suffix}.svg"
+                    f_m.write_text(svg_fn(), encoding="utf-8")
+                    created_files.append(f_m)
 
     # Hot-Swap Demo Showcase in 01_labels/
     base_eng = PrepressPackagingEngine("mam_tom_thuong_hang", "bottle_1000ml_254x94")

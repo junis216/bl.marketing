@@ -1,0 +1,163 @@
+{
+  "version": "v7.1.0",
+  "created_at": "2026-11-27T15:51:41Z",
+  "notes": "Product Marketing Assets (Shopee 1080x1080, Social Story 9:16, A6 Thank-You Card)",
+  "qa_passed": true,
+  "qa_summary": "9/9 combinations (9/9 Gates = 100%)",
+  "hot_swap_zero_drift": true,
+  "total_files": 38,
+  "artifacts": {
+    "01_labels/mam_tep_chung_thit__bottle_1000ml_254x94.svg": {
+      "sha256": "1b6b27834eeaf36a",
+      "size_bytes": 24371
+    },
+    "01_labels/mam_tep_chung_thit__jar_front_120x94.svg": {
+      "sha256": "b0a1d2162d2dcfbf",
+      "size_bytes": 6702
+    },
+    "01_labels/mam_tep_chung_thit__neck_seal_120x30.svg": {
+      "sha256": "6bfd9534e8bd84ec",
+      "size_bytes": 5628
+    },
+    "01_labels/mam_tom_thuong_hang__bottle_1000ml_254x94.svg": {
+      "sha256": "731ce9a345c65145",
+      "size_bytes": 26781
+    },
+    "01_labels/mam_tom_thuong_hang__bottle_1000ml_254x94__minimal_sail_seal.svg": {
+      "sha256": "5ba37508e3f32b88",
+      "size_bytes": 23663
+    },
+    "01_labels/mam_tom_thuong_hang__jar_front_120x94.svg": {
+      "sha256": "7a55e5cdfbee4d4f",
+      "size_bytes": 9761
+    },
+    "01_labels/mam_tom_thuong_hang__neck_seal_120x30.svg": {
+      "sha256": "493f766cef6db10a",
+      "size_bytes": 8792
+    },
+    "01_labels/nuoc_mam_nhi_cot__bottle_1000ml_254x94.svg": {
+      "sha256": "8436c5f36e8e8034",
+      "size_bytes": 26411
+    },
+    "01_labels/nuoc_mam_nhi_cot__jar_front_120x94.svg": {
+      "sha256": "6e54f496dd30f86b",
+      "size_bytes": 9286
+    },
+    "01_labels/nuoc_mam_nhi_cot__neck_seal_120x30.svg": {
+      "sha256": "1196299ef50d14b7",
+      "size_bytes": 8440
+    },
+    "02_prepress_proofs/mam_tep_chung_thit__prepress_284x124mm.svg": {
+      "sha256": "d08a330b44898358",
+      "size_bytes": 30587
+    },
+    "02_prepress_proofs/mam_tom_thuong_hang__prepress_284x124mm.svg": {
+      "sha256": "4c04baafb813e344",
+      "size_bytes": 32999
+    },
+    "02_prepress_proofs/nuoc_mam_nhi_cot__prepress_284x124mm.svg": {
+      "sha256": "e285446b938c427f",
+      "size_bytes": 32623
+    },
+    "03_box_dielines/mam_tep_chung_thit__gift_box_dieline_274x194mm.svg": {
+      "sha256": "f8f9a3e7259db7ac",
+      "size_bytes": 30892
+    },
+    "03_box_dielines/mam_tom_thuong_hang__gift_box_dieline_274x194mm.svg": {
+      "sha256": "d313d5f22d2c990f",
+      "size_bytes": 33371
+    },
+    "03_box_dielines/nuoc_mam_nhi_cot__gift_box_dieline_274x194mm.svg": {
+      "sha256": "6552c790ca18a065",
+      "size_bytes": 32963
+    },
+    "04_spot_separations/mam_tep_chung_thit__overprint_composite_284x124mm.svg": {
+      "sha256": "4c593297d74187b4",
+      "size_bytes": 40333
+    },
+    "04_spot_separations/mam_tep_chung_thit__spot_foil_gold_284x124mm.svg": {
+      "sha256": "76ae01e6bd8bbf63",
+      "size_bytes": 9913
+    },
+    "04_spot_separations/mam_tep_chung_thit__spot_uv_varnish_284x124mm.svg": {
+      "sha256": "a5298dd7de89df6e",
+      "size_bytes": 5273
+    },
+    "04_spot_separations/mam_tom_thuong_hang__overprint_composite_284x124mm.svg": {
+      "sha256": "b00bad14462f2a40",
+      "size_bytes": 42745
+    },
+    "04_spot_separations/mam_tom_thuong_hang__spot_foil_gold_284x124mm.svg": {
+      "sha256": "9bad7daae3cd6026",
+      "size_bytes": 9915
+    },
+    "04_spot_separations/mam_tom_thuong_hang__spot_uv_varnish_284x124mm.svg": {
+      "sha256": "770d398473de5d4f",
+      "size_bytes": 5275
+    },
+    "04_spot_separations/nuoc_mam_nhi_cot__overprint_composite_284x124mm.svg": {
+      "sha256": "7ef90614c6f05db7",
+      "size_bytes": 42369
+    },
+    "04_spot_separations/nuoc_mam_nhi_cot__spot_foil_gold_284x124mm.svg": {
+      "sha256": "e9e68364a21cffb5",
+      "size_bytes": 9909
+    },
+    "04_spot_separations/nuoc_mam_nhi_cot__spot_uv_varnish_284x124mm.svg": {
+      "sha256": "bfdc68529d921c57",
+      "size_bytes": 5269
+    },
+    "05_vector_pdf/mam_tep_chung_thit__prepress_vector_284x124mm.pdf": {
+      "sha256": "f5e077b3693339c6",
+      "size_bytes": 14687
+    },
+    "05_vector_pdf/mam_tom_thuong_hang__prepress_vector_284x124mm.pdf": {
+      "sha256": "c3f6999157629784",
+      "size_bytes": 14193
+    },
+    "05_vector_pdf/nuoc_mam_nhi_cot__prepress_vector_284x124mm.pdf": {
+      "sha256": "5ace51aa91081fc3",
+      "size_bytes": 14192
+    },
+    "06_qa_reports/qa_9gate_report.json": {
+      "sha256": "7a896da2cc4b831b",
+      "size_bytes": 9984
+    },
+    "07_marketing_assets/mam_tep_chung_thit__ecom_square_1080.svg": {
+      "sha256": "6f5f4832e164ccd5",
+      "size_bytes": 14194
+    },
+    "07_marketing_assets/mam_tep_chung_thit__social_story_1080x1920.svg": {
+      "sha256": "7e3294a4cd5fd327",
+      "size_bytes": 15373
+    },
+    "07_marketing_assets/mam_tep_chung_thit__thankyou_card_152x109mm.svg": {
+      "sha256": "35204a5d095c85d5",
+      "size_bytes": 15058
+    },
+    "07_marketing_assets/mam_tom_thuong_hang__ecom_square_1080.svg": {
+      "sha256": "8f0c6e186efe5a2d",
+      "size_bytes": 16851
+    },
+    "07_marketing_assets/mam_tom_thuong_hang__social_story_1080x1920.svg": {
+      "sha256": "555ca2fa810dd3f2",
+      "size_bytes": 18025
+    },
+    "07_marketing_assets/mam_tom_thuong_hang__thankyou_card_152x109mm.svg": {
+      "sha256": "b9610d924d730fec",
+      "size_bytes": 17655
+    },
+    "07_marketing_assets/nuoc_mam_nhi_cot__ecom_square_1080.svg": {
+      "sha256": "e6cdab068fc03612",
+      "size_bytes": 16524
+    },
+    "07_marketing_assets/nuoc_mam_nhi_cot__social_story_1080x1920.svg": {
+      "sha256": "b653349b44d66aa8",
+      "size_bytes": 17674
+    },
+    "07_marketing_assets/nuoc_mam_nhi_cot__thankyou_card_152x109mm.svg": {
+      "sha256": "3b30ab15cdce5866",
+      "size_bytes": 17328
+    }
+  }
+}

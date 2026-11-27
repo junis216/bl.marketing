@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="mkt-social-story-mam_tep_chung_thit" data-marketing-format="social_story" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  
+  <defs>
+    <linearGradient id="brand-gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="50%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="mkt-bg-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="0" width="1080" height="1920" fill="url(#mkt-bg-grad)"/>
+  <rect x="0" y="0" width="1080" height="24" fill="#7F1D1D"/>
+  <rect x="0" y="1896" width="1080" height="24" fill="#78350F"/>
+  <rect x="30" y="42" width="1020" height="1836" rx="24" fill="none" stroke="url(#brand-gold)" stroke-width="5"/>
+
+  <!-- Heritage Header -->
+  <rect x="170" y="88" width="740" height="46" rx="23" fill="#7F1D1D"/>
+  <text x="540" y="118" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="21" fill="#FEF3C7" letter-spacing="1.4">ĐẶC SẢN TIẾN VUA CỔ TRUYỀN XỨ THANH (TỪ 1985)</text>
+  <text x="540" y="210" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-weight="bold" font-size="68" fill="#7F1D1D" letter-spacing="3.5">AN HẠNH BA LÀNG</text>
+  <text x="540" y="295" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-weight="bold" font-size="52" fill="#7F1D1D">MẮM TÉP ĐỒNG THƯỢNG HẠNG</text>
+  <text x="540" y="346" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="23" fill="#92400E" letter-spacing="1.1">LÊN MEN THÍNH GẠO RANG VÀNG • THƠM NỒNG ĐẬM ĐÀ</text>
+
+  <!-- Center Emblem -->
+  
+  <svg id="mkt-emblem-art" data-component="MedallionArt" data-variant="royal_monogram_ah" x="315" y="420" width="450" height="442" viewBox="-15 -14.75 30 29.5" overflow="hidden">
+    <g id="illustration-slot">
+      <polygon points="12.56,5.20 5.20,12.56 -5.20,12.56 -12.56,5.20 -12.56,-5.20 -5.20,-12.56 5.20,-12.56 12.56,-5.20" fill="#7F1D1D" stroke="url(#brand-gold)" stroke-width="0.6"/>
+      <circle cx="0" cy="0" r="11.5" fill="none" stroke="url(#brand-gold)" stroke-width="0.35"/>
+      <circle cx="0" cy="0" r="10.4" fill="none" stroke="#FFFBEB" stroke-width="0.2" stroke-dasharray="1.0, 0.6"/>
+      <path d="M 0,-9.6 L 1.6,-7.4 L 0,-6.2 L -1.6,-7.4 Z" fill="url(#brand-gold)"/>
+      <path d="M -8.5,0 L -7.0,-1.1 L -5.8,0 L -7.0,1.1 Z M 8.5,0 L 7.0,-1.1 L 5.8,0 L 7.0,1.1 Z" fill="url(#brand-gold)"/>
+      <text x="0" y="2.8" text-anchor="middle" font-family="'Georgia', 'Times New Roman', serif" font-weight="bold" font-size="10.5px" fill="url(#brand-gold)" letter-spacing="-0.4px">AH</text>
+      <line x1="-5.5" y1="5.2" x2="5.5" y2="5.2" stroke="#FDE047" stroke-width="0.3"/>
+      <text x="0" y="7.8" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="1.85px" fill="#FEF3C7" letter-spacing="0.7px">BA LÀNG</text>
+    </g>
+  </svg>
+
+  <!-- USP Pill -->
+  <rect x="90" y="905" width="900" height="68" rx="34" fill="#7F1D1D" stroke="url(#brand-gold)" stroke-width="4"/>
+  <text x="540" y="948" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="27" fill="#FEF3C7">ĐỘ ĐẠM ≥ 18 gN/kg • CHƯNG THỊT BA CHỈ TUYỆT HẢO</text>
+
+  <!-- Nutrition Highlights -->
+  <g font-family="sans-serif" text-anchor="middle">
+    <rect x="70" y="1012" width="295" height="126" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <text x="217" y="1054" font-size="21" font-weight="bold" fill="#78350F">NĂNG LƯỢNG (Trong 100g)</text>
+    <text x="217" y="1108" font-size="36" font-weight="bold" fill="#7F1D1D">92 kcal</text>
+
+    <rect x="392" y="1012" width="295" height="126" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <text x="540" y="1054" font-size="21" font-weight="bold" fill="#78350F">HÀM LƯỢNG ĐẠM</text>
+    <text x="540" y="1108" font-size="36" font-weight="bold" fill="#7F1D1D">15.8 g</text>
+
+    <rect x="715" y="1012" width="295" height="126" rx="14" fill="#FFFFFF" stroke="#D97706" stroke-width="2"/>
+    <text x="862" y="1054" font-size="21" font-weight="bold" fill="#78350F">NATRI TỰ NHIÊN</text>
+    <text x="862" y="1108" font-size="36" font-weight="bold" fill="#7F1D1D">5900 mg</text>
+  </g>
+
+  <!-- Recipe / Usage Card -->
+  <rect x="70" y="1174" width="940" height="350" rx="18" fill="#FFFFFF" stroke="#D97706" stroke-width="2.5"/>
+  <rect x="70" y="1174" width="940" height="62" rx="18" fill="#7F1D1D"/>
+  <text x="540" y="1214" text-anchor="middle" font-family="sans-serif" font-weight="bold" font-size="25" fill="#FEF3C7">CÁCH CHẾ BIẾN MẮM TÉP CHƯNG THỊT:</text>
+  <g font-family="sans-serif" font-size="24" fill="#1C1917">
+    <text x="108" y="1286">• Phi thơm hành khô, sả băm và riềng giã nhỏ,</text>
+    <text x="108" y="1338">  cho thịt băm đảo săn rồi thêm 3 thìa mắm tép</text>
+    <text x="108" y="1390">  cùng 1.5 thìa đường, rim nhỏ lửa tới khi sánh</text>
+    <text x="108" y="1442">  đỏ au, dậy mùi thơm lừng dùng ăn cơm nóng.</text>
+    <text x="108" y="1496" font-weight="bold" fill="#78350F">• Bảo quản nơi thoáng mát, giữ lạnh sau khi mở.</text>
+  </g>
+
+  <!-- Bottom Scan QR CTA -->
+  <rect x="70" y="1564" width="940" height="250" rx="18" fill="#7F1D1D" stroke="url(#brand-gold)" stroke-width="3.5"/>
+  <text x="115" y="1632" font-family="'Georgia', serif" font-weight="bold" font-size="36" fill="#FDE047">QUÉT MÃ QR TRUY XUẤT NGUỒN GỐC</text>
+  <text x="115" y="1682" font-family="sans-serif" font-size="24" fill="#FFFFFF">Chính hãng Làng nghề Ba Làng • Nghi Sơn, Thanh Hóa</text>
+  <text x="115" y="1730" font-family="sans-serif" font-weight="bold" font-size="24" fill="#FEF3C7">THỂ TÍCH THỰC: 500 ML (KHỐI LƯỢNG TỊNH: 580 G)</text>
+  <text x="115" y="1776" font-family="sans-serif" font-weight="bold" font-size="24" fill="#FDE047">Hotline: 0912.345.678  •  Xuất xứ: Việt Nam</text>
+  <g transform="translate(815, 1608)">
+    <rect x="0" y="0" width="160" height="160" rx="12" fill="#FFFFFF" stroke="url(#brand-gold)" stroke-width="3"/>
+    <path d="M12.000,12.000 h32.828 v4.690 h-32.828 Z M49.517,12.000 h4.690 v4.690 h-4.690 Z M72.966,12.000 h14.069 v4.690 h-14.069 Z M96.414,12.000 h4.690 v4.690 h-4.690 Z M115.172,12.000 h32.828 v4.690 h-32.828 Z M12.000,16.690 h4.690 v4.690 h-4.690 Z M40.138,16.690 h4.690 v4.690 h-4.690 Z M58.897,16.690 h4.690 v4.690 h-4.690 Z M68.276,16.690 h4.690 v4.690 h-4.690 Z M82.345,16.690 h4.690 v4.690 h-4.690 Z M91.724,16.690 h9.379 v4.690 h-9.379 Z M115.172,16.690 h4.690 v4.690 h-4.690 Z M143.310,16.690 h4.690 v4.690 h-4.690 Z M12.000,21.379 h4.690 v4.690 h-4.690 Z M21.379,21.379 h14.069 v4.690 h-14.069 Z M40.138,21.379 h4.690 v4.690 h-4.690 Z M49.517,21.379 h4.690 v4.690 h-4.690 Z M72.966,21.379 h4.690 v4.690 h-4.690 Z M91.724,21.379 h9.379 v4.690 h-9.379 Z M115.172,21.379 h4.690 v4.690 h-4.690 Z M124.552,21.379 h14.069 v4.690 h-14.069 Z M143.310,21.379 h4.690 v4.690 h-4.690 Z M12.000,26.069 h4.690 v4.690 h-4.690 Z M21.379,26.069 h14.069 v4.690 h-14.069 Z M40.138,26.069 h4.690 v4.690 h-4.690 Z M54.207,26.069 h4.690 v4.690 h-4.690 Z M68.276,26.069 h4.690 v4.690 h-4.690 Z M82.345,26.069 h14.069 v4.690 h-14.069 Z M105.793,26.069 h4.690 v4.690 h-4.690 Z M115.172,26.069 h4.690 v4.690 h-4.690 Z M124.552,26.069 h14.069 v4.690 h-14.069 Z M143.310,26.069 h4.690 v4.690 h-4.690 Z M12.000,30.759 h4.690 v4.690 h-4.690 Z M21.379,30.759 h14.069 v4.690 h-14.069 Z M40.138,30.759 h4.690 v4.690 h-4.690 Z M54.207,30.759 h9.379 v4.690 h-9.379 Z M68.276,30.759 h4.690 v4.690 h-4.690 Z M82.345,30.759 h9.379 v4.690 h-9.379 Z M96.414,30.759 h4.690 v4.690 h-4.690 Z M115.172,30.759 h4.690 v4.690 h-4.690 Z M124.552,30.759 h14.069 v4.690 h-14.069 Z M143.310,30.759 h4.690 v4.690 h-4.690 Z M12.000,35.448 h4.690 v4.690 h-4.690 Z M40.138,35.448 h4.690 v4.690 h-4.690 Z M49.517,35.448 h32.828 v4.690 h-32.828 Z M87.034,35.448 h14.069 v4.690 h-14.069 Z M115.172,35.448 h4.690 v4.690 h-4.690 Z M143.310,35.448 h4.690 v4.690 h-4.690 Z M12.000,40.138 h32.828 v4.690 h-32.828 Z M49.517,40.138 h4.690 v4.690 h-4.690 Z M58.897,40.138 h4.690 v4.690 h-4.690 Z M68.276,40.138 h4.690 v4.690 h-4.690 Z M77.655,40.138 h4.690 v4.690 h-4.690 Z M87.034,40.138 h4.690 v4.690 h-4.690 Z M96.414,40.138 h4.690 v4.690 h-4.690 Z M105.793,40.138 h4.690 v4.690 h-4.690 Z M115.172,40.138 h32.828 v4.690 h-32.828 Z M54.207,44.828 h4.690 v4.690 h-4.690 Z M63.586,44.828 h4.690 v4.690 h-4.690 Z M72.966,44.828 h4.690 v4.690 h-4.690 Z M96.414,44.828 h14.069 v4.690 h-14.069 Z M12.000,49.517 h4.690 v4.690 h-4.690 Z M21.379,49.517 h4.690 v4.690 h-4.690 Z M40.138,49.517 h9.379 v4.690 h-9.379 Z M54.207,49.517 h4.690 v4.690 h-4.690 Z M63.586,49.517 h4.690 v4.690 h-4.690 Z M72.966,49.517 h4.690 v4.690 h-4.690 Z M82.345,49.517 h9.379 v4.690 h-9.379 Z M105.793,49.517 h4.690 v4.690 h-4.690 Z M119.862,49.517 h4.690 v4.690 h-4.690 Z M133.931,49.517 h4.690 v4.690 h-4.690 Z M143.310,49.517 h4.690 v4.690 h-4.690 Z M26.069,54.207 h4.690 v4.690 h-4.690 Z M35.448,54.207 h4.690 v4.690 h-4.690 Z M68.276,54.207 h4.690 v4.690 h-4.690 Z M87.034,54.207 h9.379 v4.690 h-9.379 Z M101.103,54.207 h4.690 v4.690 h-4.690 Z M115.172,54.207 h9.379 v4.690 h-9.379 Z M138.621,54.207 h9.379 v4.690 h-9.379 Z M26.069,58.897 h4.690 v4.690 h-4.690 Z M35.448,58.897 h14.069 v4.690 h-14.069 Z M54.207,58.897 h4.690 v4.690 h-4.690 Z M68.276,58.897 h14.069 v4.690 h-14.069 Z M87.034,58.897 h9.379 v4.690 h-9.379 Z M101.103,58.897 h4.690 v4.690 h-4.690 Z M124.552,58.897 h14.069 v4.690 h-14.069 Z M143.310,58.897 h4.690 v4.690 h-4.690 Z M21.379,63.586 h4.690 v4.690 h-4.690 Z M30.759,63.586 h4.690 v4.690 h-4.690 Z M44.828,63.586 h4.690 v4.690 h-4.690 Z M58.897,63.586 h9.379 v4.690 h-9.379 Z M77.655,63.586 h14.069 v4.690 h-14.069 Z M96.414,63.586 h14.069 v4.690 h-14.069 Z M115.172,63.586 h4.690 v4.690 h-4.690 Z M129.241,63.586 h4.690 v4.690 h-4.690 Z M16.690,68.276 h9.379 v4.690 h-9.379 Z M35.448,68.276 h9.379 v4.690 h-9.379 Z M58.897,68.276 h23.448 v4.690 h-23.448 Z M101.103,68.276 h9.379 v4.690 h-9.379 Z M115.172,68.276 h9.379 v4.690 h-9.379 Z M143.310,68.276 h4.690 v4.690 h-4.690 Z M12.000,72.966 h14.069 v4.690 h-14.069 Z M49.517,72.966 h9.379 v4.690 h-9.379 Z M72.966,72.966 h9.379 v4.690 h-9.379 Z M101.103,72.966 h9.379 v4.690 h-9.379 Z M115.172,72.966 h9.379 v4.690 h-9.379 Z M138.621,72.966 h9.379 v4.690 h-9.379 Z M21.379,77.655 h4.690 v4.690 h-4.690 Z M30.759,77.655 h14.069 v4.690 h-14.069 Z M54.207,77.655 h14.069 v4.690 h-14.069 Z M82.345,77.655 h4.690 v4.690 h-4.690 Z M91.724,77.655 h23.448 v4.690 h-23.448 Z M119.862,77.655 h9.379 v4.690 h-9.379 Z M143.310,77.655 h4.690 v4.690 h-4.690 Z M21.379,82.345 h9.379 v4.690 h-9.379 Z M35.448,82.345 h4.690 v4.690 h-4.690 Z M54.207,82.345 h9.379 v4.690 h-9.379 Z M68.276,82.345 h9.379 v4.690 h-9.379 Z M96.414,82.345 h14.069 v4.690 h-14.069 Z M124.552,82.345 h4.690 v4.690 h-4.690 Z M16.690,87.034 h4.690 v4.690 h-4.690 Z M30.759,87.034 h4.690 v4.690 h-4.690 Z M40.138,87.034 h9.379 v4.690 h-9.379 Z M54.207,87.034 h4.690 v4.690 h-4.690 Z M68.276,87.034 h9.379 v4.690 h-9.379 Z M82.345,87.034 h9.379 v4.690 h-9.379 Z M105.793,87.034 h4.690 v4.690 h-4.690 Z M115.172,87.034 h9.379 v4.690 h-9.379 Z M143.310,87.034 h4.690 v4.690 h-4.690 Z M16.690,91.724 h18.759 v4.690 h-18.759 Z M44.828,91.724 h4.690 v4.690 h-4.690 Z M54.207,91.724 h14.069 v4.690 h-14.069 Z M87.034,91.724 h9.379 v4.690 h-9.379 Z M101.103,91.724 h9.379 v4.690 h-9.379 Z M115.172,91.724 h9.379 v4.690 h-9.379 Z M133.931,91.724 h14.069 v4.690 h-14.069 Z M12.000,96.414 h23.448 v4.690 h-23.448 Z M40.138,96.414 h9.379 v4.690 h-9.379 Z M63.586,96.414 h4.690 v4.690 h-4.690 Z M72.966,96.414 h9.379 v4.690 h-9.379 Z M87.034,96.414 h9.379 v4.690 h-9.379 Z M101.103,96.414 h4.690 v4.690 h-4.690 Z M110.483,96.414 h14.069 v4.690 h-14.069 Z M129.241,96.414 h4.690 v4.690 h-4.690 Z M143.310,96.414 h4.690 v4.690 h-4.690 Z M35.448,101.103 h4.690 v4.690 h-4.690 Z M54.207,101.103 h4.690 v4.690 h-4.690 Z M77.655,101.103 h14.069 v4.690 h-14.069 Z M96.414,101.103 h4.690 v4.690 h-4.690 Z M115.172,101.103 h14.069 v4.690 h-14.069 Z M12.000,105.793 h9.379 v4.690 h-9.379 Z M26.069,105.793 h9.379 v4.690 h-9.379 Z M40.138,105.793 h4.690 v4.690 h-4.690 Z M58.897,105.793 h4.690 v4.690 h-4.690 Z M68.276,105.793 h14.069 v4.690 h-14.069 Z M87.034,105.793 h4.690 v4.690 h-4.690 Z M96.414,105.793 h37.517 v4.690 h-37.517 Z M138.621,105.793 h4.690 v4.690 h-4.690 Z M49.517,110.483 h4.690 v4.690 h-4.690 Z M58.897,110.483 h4.690 v4.690 h-4.690 Z M72.966,110.483 h9.379 v4.690 h-9.379 Z M91.724,110.483 h4.690 v4.690 h-4.690 Z M105.793,110.483 h4.690 v4.690 h-4.690 Z M124.552,110.483 h14.069 v4.690 h-14.069 Z M143.310,110.483 h4.690 v4.690 h-4.690 Z M12.000,115.172 h32.828 v4.690 h-32.828 Z M49.517,115.172 h4.690 v4.690 h-4.690 Z M58.897,115.172 h14.069 v4.690 h-14.069 Z M82.345,115.172 h14.069 v4.690 h-14.069 Z M105.793,115.172 h4.690 v4.690 h-4.690 Z M115.172,115.172 h4.690 v4.690 h-4.690 Z M124.552,115.172 h4.690 v4.690 h-4.690 Z M143.310,115.172 h4.690 v4.690 h-4.690 Z M12.000,119.862 h4.690 v4.690 h-4.690 Z M40.138,119.862 h4.690 v4.690 h-4.690 Z M54.207,119.862 h23.448 v4.690 h-23.448 Z M96.414,119.862 h14.069 v4.690 h-14.069 Z M124.552,119.862 h4.690 v4.690 h-4.690 Z M138.621,119.862 h9.379 v4.690 h-9.379 Z M12.000,124.552 h4.690 v4.690 h-4.690 Z M21.379,124.552 h14.069 v4.690 h-14.069 Z M40.138,124.552 h4.690 v4.690 h-4.690 Z M58.897,124.552 h4.690 v4.690 h-4.690 Z M72.966,124.552 h4.690 v4.690 h-4.690 Z M82.345,124.552 h4.690 v4.690 h-4.690 Z M101.103,124.552 h32.828 v4.690 h-32.828 Z M12.000,129.241 h4.690 v4.690 h-4.690 Z M21.379,129.241 h14.069 v4.690 h-14.069 Z M40.138,129.241 h4.690 v4.690 h-4.690 Z M54.207,129.241 h4.690 v4.690 h-4.690 Z M63.586,129.241 h4.690 v4.690 h-4.690 Z M72.966,129.241 h4.690 v4.690 h-4.690 Z M82.345,129.241 h9.379 v4.690 h-9.379 Z M96.414,129.241 h4.690 v4.690 h-4.690 Z M110.483,129.241 h4.690 v4.690 h-4.690 Z M124.552,129.241 h18.759 v4.690 h-18.759 Z M12.000,133.931 h4.690 v4.690 h-4.690 Z M21.379,133.931 h14.069 v4.690 h-14.069 Z M40.138,133.931 h4.690 v4.690 h-4.690 Z M49.517,133.931 h18.759 v4.690 h-18.759 Z M72.966,133.931 h4.690 v4.690 h-4.690 Z M82.345,133.931 h4.690 v4.690 h-4.690 Z M91.724,133.931 h4.690 v4.690 h-4.690 Z M110.483,133.931 h4.690 v4.690 h-4.690 Z M124.552,133.931 h4.690 v4.690 h-4.690 Z M138.621,133.931 h9.379 v4.690 h-9.379 Z M12.000,138.621 h4.690 v4.690 h-4.690 Z M40.138,138.621 h4.690 v4.690 h-4.690 Z M54.207,138.621 h4.690 v4.690 h-4.690 Z M63.586,138.621 h4.690 v4.690 h-4.690 Z M72.966,138.621 h9.379 v4.690 h-9.379 Z M87.034,138.621 h4.690 v4.690 h-4.690 Z M105.793,138.621 h4.690 v4.690 h-4.690 Z M119.862,138.621 h4.690 v4.690 h-4.690 Z M129.241,138.621 h4.690 v4.690 h-4.690 Z M12.000,143.310 h32.828 v4.690 h-32.828 Z M49.517,143.310 h9.379 v4.690 h-9.379 Z M68.276,143.310 h4.690 v4.690 h-4.690 Z M82.345,143.310 h9.379 v4.690 h-9.379 Z M105.793,143.310 h4.690 v4.690 h-4.690 Z M115.172,143.310 h18.759 v4.690 h-18.759 Z M143.310,143.310 h4.690 v4.690 h-4.690 Z" fill="#7F1D1D" fill-rule="nonzero"/>
+  </g>
+</svg>

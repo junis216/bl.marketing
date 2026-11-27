@@ -27,6 +27,7 @@ if str(WORKSPACE_DIR) not in sys.path:
     sys.path.insert(0, str(WORKSPACE_DIR))
 
 from core.generators.label_compiler import PrepressPackagingEngine, load_json_config
+from core.generators.marketing_assets import MarketingAssetExporter
 from core.generators.prepress_separations import PrepressSeparationExporter
 from core.qa.inspector_9gate import Mandatory9GateInspector
 
@@ -65,6 +66,13 @@ def render_view_mode_svg(eng: PrepressPackagingEngine, view_mode: str) -> str:
         return eng.compile_prepress_imposition_svg()
     if view_mode == "dieline":
         return eng.compile_folding_box_dieline_svg()
+    if view_mode in ("ecom_square", "social_story", "thankyou_card"):
+        mkt = MarketingAssetExporter(eng)
+        if view_mode == "ecom_square":
+            return mkt.compile_ecom_square_svg()
+        if view_mode == "social_story":
+            return mkt.compile_social_story_svg()
+        return mkt.compile_thankyou_card_svg()
     sep = PrepressSeparationExporter(eng)
     if view_mode == "foil":
         return sep.compile_spot_foil_gold_svg()
