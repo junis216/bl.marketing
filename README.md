@@ -49,3 +49,4 @@ python3 bl_cli.py diff-releases --v1 v5.0.0 --v2 v6.0.0
 # 5. Thay thế độc lập (Hot-Swap) một thành phần với khóa SHA-256
 python3 bl_cli.py swap --sku mam_tom_thuong_hang --layout bottle_1000ml_254x94 --slot logo --variant minimal_sail_seal
 ```
+# bl.marketing
